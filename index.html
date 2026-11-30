@@ -1612,10 +1612,11 @@ const G3 = (() => {
     addEventListener("keydown", e => { if (/INPUT|TEXTAREA/.test(document.activeElement && document.activeElement.tagName)) return; const k = { ArrowUp: "u", KeyW: "u", KeyZ: "u", ArrowDown: "d", KeyS: "d", ArrowLeft: "l", KeyA: "l", KeyQ: "l", ArrowRight: "r", KeyD: "r" }[e.code]; if (k && sc && !sc.studio && route === "world" && !document.querySelector(".ov")) { keys[k] = 1; e.preventDefault(); } });
     addEventListener("keyup", e => { const k = { ArrowUp: "u", KeyW: "u", KeyZ: "u", ArrowDown: "d", KeyS: "d", ArrowLeft: "l", KeyA: "l", KeyQ: "l", ArrowRight: "r", KeyD: "r" }[e.code]; if (k) delete keys[k]; });
     addEventListener("blur", () => { keys = {}; });
-    addEventListener("resize", resize);
+    addEventListener("resize", resize); addEventListener("orientationchange", () => setTimeout(resize, 250)); if (window.visualViewport) visualViewport.addEventListener("resize", resize);
     return true;
   }
-  function resize() { if (!stage || !R || !sc) return; const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return; R.setSize(w, h, false); cam.aspect = w / h; cam.fov = w / h < .8 ? 52 : 40; cam.updateProjectionMatrix(); place(true); }
+  let lastW = 0, lastH = 0;
+  function resize() { if (!stage || !R || !sc) return; const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return; lastW = w; lastH = h; R.setSize(w, h, false); cam.aspect = w / h; cam.fov = w / h < .8 ? 52 : 40; cam.updateProjectionMatrix(); place(true); }
   const tgt = new T.Vector3();
   function place(snap, dt) {
     if (sc.studio) { cam.fov = 30; cam.position.set(0, 1.25, 4.6); cam.lookAt(0, .95, 0); cam.updateProjectionMatrix(); return; }
@@ -1624,7 +1625,9 @@ const G3 = (() => {
     const kf = snap ? 1 : 1 - Math.exp(-(dt || .016) * (sc.focusPt ? 2.4 : drag && drag.moved && !drag.rot ? 14 : 3.2));
     tgt.lerp(want, kf);
     const cp = Math.cos(sc.pitch), off = new T.Vector3(Math.sin(sc.yaw) * cp, Math.sin(sc.pitch), Math.cos(sc.yaw) * cp);
-    sc.camDist = snap ? sc.dist : sc.camDist + (sc.dist - sc.camDist) * (1 - Math.exp(-(dt || .016) * 3));
+    const W0 = stage ? stage.clientWidth : innerWidth, H0 = stage ? stage.clientHeight : innerHeight, asp = W0 / Math.max(1, H0);
+    const fk = asp < .8 ? (sc.kind === "maison" ? 1.45 : 1.1) : Math.min(W0, H0) < 520 ? (sc.kind === "maison" ? 1 : .72) : 1, want2 = sc.dist * fk;
+    sc.camDist = snap ? want2 : sc.camDist + (want2 - sc.camDist) * (1 - Math.exp(-(dt || .016) * 3));
     sc.liftCur = snap || sc.liftCur == null ? (sc.lift || 0) : sc.liftCur + ((sc.lift || 0) - sc.liftCur) * (1 - Math.exp(-(dt || .016) * 4));
     cam.position.copy(tgt).addScaledVector(off, sc.camDist); cam.lookAt(tgt);
     if (sc.walls.length) { const dir = new T.Vector3(off.x, 0, off.z).normalize(); sc.walls.forEach(w => { w.visible = w.userData.normal.dot(dir) < .25; }); }
@@ -1634,7 +1637,7 @@ const G3 = (() => {
     if (stage) stage.querySelectorAll(".tag,.thought,.pie").forEach(x => x.remove());
     stage = el; closePie(); keys = {};
     sc = build(); scenes[key] = sc;
-    if (!sc.studio && el.clientWidth / Math.max(1, el.clientHeight) < .8) { const k = sc.kind === "maison" ? 1.45 : 1.25; sc.dist *= k; sc.camDist = sc.dist; sc.dmax *= 1.2; if (sc.kind === "maison") sc.yaw = PI / 2 - .3; }
+    if (!sc.studio && el.clientWidth / Math.max(1, el.clientHeight) < .8 && sc.kind === "maison") sc.yaw = PI / 2 - .3;
     el.prepend(canvas);
     sc.tagEls = sc.tags.map(t => { const d = document.createElement("div"); d.className = "tag " + t.cls; if (t.c) d.style.setProperty("--c", t.c); d.innerHTML = t.html; el.appendChild(d); return d; });
     thoughtEl = document.createElement("div"); thoughtEl.className = "thought"; thoughtEl.hidden = true; el.appendChild(thoughtEl);
@@ -1658,6 +1661,7 @@ const G3 = (() => {
   function loop() {
     raf = requestAnimationFrame(loop);
     if (!stage || !stage.isConnected) { cancelAnimationFrame(raf); raf = 0; return; }
+    if (stage.clientWidth !== lastW || stage.clientHeight !== lastH) resize();
     const dt = Math.min(clock.getDelta(), .05), t = clock.elapsedTime;
     const p = sc.player, norm = a => Math.atan2(Math.sin(a), Math.cos(a));
     if (sc.studio && p) { p.rotation.y += dt * .5; animate(p, dt, false, t); }
