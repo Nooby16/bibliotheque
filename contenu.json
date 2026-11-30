@@ -1,0 +1,3866 @@
+{
+ "_aide": "Format des questions : QCM {q, o:[bonne réponse en premier, puis les fausses], x:explication} ; vrai/faux {q, tf:true|false, x} ; association {q, m:[[gauche, droite], ...], x} ; ordre {q, ord:[éléments dans le bon ordre], x}. Les options sont mélangées automatiquement.",
+ "worlds": [
+  {
+   "id": "fabliaux",
+   "name": "La Taverne d'Arras",
+   "work": "Fabliaux du Moyen Âge",
+   "era": "XIIe – XIVe s.",
+   "year": 1250,
+   "color": "#c98b3f",
+   "icon": "🍺",
+   "guide": {
+    "name": "Jehan le jongleur",
+    "icon": "🪕"
+   },
+   "intro": [
+    "Oyez, oyez ! Une crue de pages a noyé la Bibliothèque des siècles, et tu as atterri dans ma taverne, en Artois.",
+    "Ici on récite des fabliaux : de courts récits en vers où le plus malin gagne, que l'on soit vilain, prêtre ou bourgeois.",
+    "Prouve-moi que tu connais l'engin, la ruse, et je te rendrai la première page du programme."
+   ],
+   "outro": [
+    "Par saint Pierre ! Tu ris comme un jongleur et tu raisonnes comme Bédier.",
+    "Prends cette page. La prochaine porte mène à une abbaye des Pyrénées, où l'on ne rit plus seulement : on débat."
+   ],
+   "quests": [
+    {
+     "title": "L'essentiel du genre",
+     "qs": [
+      {
+       "q": "Quelle définition Joseph Bédier donne-t-il du fabliau en 1893 ?",
+       "o": [
+        "« Des contes à rire en vers »",
+        "« Des récits courtois en prose »",
+        "« Des fables animalières »",
+        "« Des exempla pour les sermons »"
+       ],
+       "x": "Bédier, Les Fabliaux (1893) : la définition de référence."
+      },
+      {
+       "q": "Quels sont le mètre et les rimes habituels du fabliau ?",
+       "o": [
+        "Octosyllabes à rimes plates",
+        "Alexandrins à rimes croisées",
+        "Décasyllabes à rimes embrassées",
+        "Vers libres sans rimes"
+       ],
+       "x": "L'octosyllabe est le vers narratif par excellence au Moyen Âge (romans, lais, Renart) ; rimes plates = AABB."
+      },
+      {
+       "q": "Sur quelle période s'étendent les fabliaux ?",
+       "o": [
+        "Fin XIIe – milieu XIVe siècle",
+        "Fin IXe – milieu XIe siècle",
+        "Fin XIVe – milieu XVIe siècle",
+        "Début XIe – fin XIIe siècle"
+       ],
+       "x": "Environ 150 textes, surtout dans le nord de la France (Picardie, Artois)."
+      },
+      {
+       "q": "Le mot fabliau est la forme picarde de fableau, diminutif de fable (latin fabula).",
+       "tf": true,
+       "x": "C'est un « petit conte ». Les textes se nomment aussi conte, dit, aventure ou exemple."
+      },
+      {
+       "q": "Les fabliaux mettent souvent en scène du merveilleux et des animaux qui parlent.",
+       "tf": false,
+       "x": "Non : cadre réaliste et contemporain (maison, taverne, marché, église). Les animaux qui parlent, c'est Renart."
+      },
+      {
+       "q": "Que désigne le mot « mire » ?",
+       "o": [
+        "Un médecin",
+        "Un miroir",
+        "Un mendiant",
+        "Un meunier"
+       ],
+       "x": "D'où Le Vilain mire : le paysan devenu médecin."
+      },
+      {
+       "q": "Combien de fabliaux compte-t-on environ ?",
+       "o": [
+        "Environ 150",
+        "Une vingtaine",
+        "Plus de mille",
+        "Exactement 72"
+       ],
+       "x": "147 pour Bédier, environ 160 pour Nykrog : les frontières du genre sont floues."
+      }
+     ]
+    },
+    {
+     "title": "Ruse, rire et satire",
+     "qs": [
+      {
+       "q": "Qu'est-ce que l'« engin » dans les fabliaux ?",
+       "o": [
+        "La ruse, l'intelligence pratique",
+        "La bêtise, la naïveté du vilain",
+        "Le hasard, la chance du héros",
+        "La force, la violence physique"
+       ],
+       "x": "L'engin est le vrai moteur du récit : le plus malin l'emporte, quelle que soit sa condition."
+      },
+      {
+       "q": "Associe chaque fabliau à son ressort comique.",
+       "m": [
+        [
+         "Brunain, la vache au prêtre",
+         "Un sermon pris au pied de la lettre"
+        ],
+        [
+         "Le Vilain mire",
+         "Un mari médecin malgré lui, sous les coups"
+        ],
+        [
+         "Estula",
+         "Un quiproquo sur un nom de chien"
+        ],
+        [
+         "Le Vilain qui conquit le paradis en plaidant",
+         "Un paysan force la porte du paradis"
+        ]
+       ],
+       "x": "« Dieu rend au double » ; « Estula » / « Es-tu là ? » ; le vilain rappelle aux saints leurs propres fautes."
+      },
+      {
+       "q": "Quelle est la cible favorite de la satire dans les fabliaux ?",
+       "o": [
+        "Le prêtre",
+        "Le roi",
+        "Le chevalier",
+        "Le marchand"
+       ],
+       "x": "Avarice, gourmandise, luxure : un anticléricalisme courant au Moyen Âge, sans remise en cause de la foi."
+      },
+      {
+       "q": "Quelle comédie de Molière s'inspire du Vilain mire ?",
+       "o": [
+        "Le Médecin malgré lui",
+        "Le Malade imaginaire",
+        "Tartuffe",
+        "L'Avare"
+       ],
+       "x": "La postérité du fabliau : Boccace, Chaucer, La Fontaine, Molière."
+      },
+      {
+       "q": "Le fabliau est un genre réaliste au sens du XIXe siècle : une peinture sociale documentaire.",
+       "tf": false,
+       "x": "Piège ! C'est un réalisme de types et de situations, au service du rire."
+      },
+      {
+       "q": "Comment fonctionne souvent la morale finale ?",
+       "o": [
+        "Elle est décalée et ironique",
+        "Elle est sérieuse et chrétienne",
+        "Elle est absente du genre",
+        "Elle est rédigée en latin"
+       ],
+       "x": "Trop banale, ironique ou cynique (le plus malin a raison) : elle se moque de l'idée même d'enseigner."
+      },
+      {
+       "q": "Qui définit le comique comme « du mécanique plaqué sur du vivant » ?",
+       "o": [
+        "Bergson, Le Rire (1900)",
+        "Bakhtine, Rabelais (1965)",
+        "Bédier, Les Fabliaux (1893)",
+        "Jauss, La Réception (1978)"
+       ],
+       "x": "Les personnages réduits à un désir se comportent comme des automates que la ruse fait dérailler."
+      }
+     ]
+    },
+    {
+     "title": "Le débat critique",
+     "qs": [
+      {
+       "q": "Quelle est la thèse de Per Nykrog (1957) ?",
+       "o": [
+        "Un genre courtois burlesque, pour l'aristocratie",
+        "Un genre bourgeois, né dans les villes du Nord",
+        "Des contes indiens, venus par l'Orient",
+        "Un genre clérical, destiné aux sermons"
+       ],
+       "x": "Le public rit parce qu'il connaît les codes courtois parodiés."
+      },
+      {
+       "q": "Quelle thèse Bédier réfute-t-il ?",
+       "o": [
+        "L'origine orientale (Gaston Paris)",
+        "Le public aristocratique (Nykrog)",
+        "La mouvance des textes (Rychner)",
+        "Le jeu sur la lettre (Bloch)"
+       ],
+       "x": "Bédier voit au contraire un genre bourgeois, né dans les villes du Nord."
+      },
+      {
+       "q": "Associe chaque critique à son idée.",
+       "m": [
+        [
+         "Jean Rychner",
+         "Les variantes : un texte remanié selon le public"
+        ],
+        [
+         "R. Howard Bloch",
+         "Le jeu sur le langage et la lettre"
+        ],
+        [
+         "Mikhaïl Bakhtine",
+         "Le rire carnavalesque, le bas corporel"
+        ],
+        [
+         "Hans Robert Jauss",
+         "L'horizon d'attente du public"
+        ]
+       ],
+       "x": "La parodie suppose que le public connaisse les genres parodiés (Jauss)."
+      },
+      {
+       "q": "Qui a écrit Des fabliaux et des hommes (2015) ?",
+       "o": [
+        "Alain Corbellari",
+        "Philippe Ménard",
+        "Dominique Boutet",
+        "Per Nykrog"
+       ],
+       "x": "Corbellari lit le genre à travers son matérialisme : le corps et les biens au centre du récit."
+      },
+      {
+       "q": "Remets les critiques dans l'ordre chronologique.",
+       "ord": [
+        "Bédier (1893)",
+        "Nykrog (1957)",
+        "Rychner (1960)",
+        "Ménard (1983)",
+        "Bloch (1986)",
+        "Corbellari (2015)"
+       ],
+       "x": "Un siècle de débat sur le public et la nature du rire."
+      },
+      {
+       "q": "Pour Bédier, le fabliau est un genre bourgeois, né dans les villes du Nord.",
+       "tf": true,
+       "x": "Opposé à la littérature courtoise. Nykrog renversera la perspective."
+      }
+     ]
+    },
+    {
+     "title": "Mission grammaire : le sermon du prêtre",
+     "grammar": true,
+     "qs": [
+      {
+       "q": "« Dieu rend au double. » Quelle est la fonction de « Dieu » ?",
+       "o": [
+        "Sujet",
+        "COD",
+        "Attribut du sujet",
+        "Apposition"
+       ],
+       "x": "C'est de lui qu'on dit quelque chose, et il commande l'accord du verbe."
+      },
+      {
+       "q": "« Vilain » passe du sens social (paysan) au sens moral (laid, grossier). Cette analyse relève d'une étude…",
+       "o": [
+        "diachronique",
+        "synchronique",
+        "morphologique",
+        "phonétique"
+       ],
+       "x": "Diachronique = l'évolution du sens à travers le temps (villanus, paysan du domaine)."
+      },
+      {
+       "q": "Fabliau, diminutif de fable : quel procédé de formation ?",
+       "o": [
+        "Dérivation suffixale",
+        "Composition",
+        "Conversion",
+        "Emprunt à une langue étrangère"
+       ],
+       "x": "Base + suffixe diminutif."
+      },
+      {
+       "q": "« Le prêtre, gourmand et avare, convoite la vache. » Fonction de « gourmand et avare » ?",
+       "o": [
+        "Épithètes détachées",
+        "Épithètes liées",
+        "Attributs du sujet",
+        "Compléments circonstanciels"
+       ],
+       "x": "Adjectifs séparés du nom par une virgule : épithète détachée (l'apposition, elle, est un GN)."
+      },
+      {
+       "q": "« La vache que le vilain a … revient avec une autre. » (donner)",
+       "o": [
+        "donnée",
+        "donné",
+        "donnés",
+        "données"
+       ],
+       "x": "Avoir + COD antéposé (« que », mis pour « la vache ») : accord au féminin singulier."
+      },
+      {
+       "q": "« Es-tu là ? » Quel type d'interrogation ?",
+       "o": [
+        "Directe totale",
+        "Directe partielle",
+        "Indirecte totale",
+        "Indirecte partielle"
+       ],
+       "x": "Inversion du sujet, point d'interrogation, réponse par oui/non : directe et totale."
+      },
+      {
+       "q": "« Le vilain rusé trompe le prêtre. » Fonction de « rusé » ?",
+       "o": [
+        "Épithète liée",
+        "Attribut du sujet",
+        "Apposition",
+        "COD"
+       ],
+       "x": "Adjectif accolé au nom sans verbe ni virgule."
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "n": "Joseph Bédier",
+     "w": "Les Fabliaux (1893)",
+     "i": "« Contes à rire en vers », genre bourgeois et populaire",
+     "u": "Définir le genre ; discuter le public",
+     "r": 1
+    },
+    {
+     "n": "Per Nykrog",
+     "w": "Les Fabliaux (1957)",
+     "i": "« Burlesque courtois », public aristocratique",
+     "u": "Analyser la parodie des codes courtois"
+    },
+    {
+     "n": "Jean Rychner",
+     "w": "Contribution à l'étude des fabliaux (1960)",
+     "i": "Les versions varient selon le public",
+     "u": "Montrer la mouvance du texte médiéval"
+    },
+    {
+     "n": "Philippe Ménard",
+     "w": "Les Fabliaux, contes à rire du Moyen Âge (1983)",
+     "i": "Le rire, ses procédés, ses limites",
+     "u": "Classer les formes du comique"
+    },
+    {
+     "n": "Dominique Boutet",
+     "w": "Les Fabliaux (1985)",
+     "i": "Synthèse : genre, structures, idéologie",
+     "u": "Un plan clair pour l'introduction"
+    },
+    {
+     "n": "R. Howard Bloch",
+     "w": "The Scandal of the Fabliaux (1986)",
+     "i": "Le fabliau joue sur le langage et la lettre",
+     "u": "Jeux de mots, métaphores littéralisées"
+    },
+    {
+     "n": "Alain Corbellari",
+     "w": "Des fabliaux et des hommes (2015)",
+     "i": "Narration brève et matérialisme",
+     "u": "Le corps et les biens au centre du récit"
+    },
+    {
+     "n": "Mikhaïl Bakhtine",
+     "w": "L'Œuvre de François Rabelais (1965)",
+     "i": "Carnaval, rabaissement, bas corporel",
+     "u": "Le rire qui renverse les hiérarchies"
+    },
+    {
+     "n": "Henri Bergson",
+     "w": "Le Rire (1900)",
+     "i": "« Du mécanique plaqué sur du vivant »",
+     "u": "Personnages-automates, répétition, quiproquo"
+    },
+    {
+     "n": "Hans Robert Jauss",
+     "w": "Pour une esthétique de la réception (1978)",
+     "i": "L'« horizon d'attente » du public",
+     "u": "La parodie suppose la connaissance des genres"
+    }
+   ]
+  },
+  {
+   "id": "heptameron",
+   "name": "L'abbaye de Sarrance",
+   "work": "Marguerite de Navarre, L'Heptaméron",
+   "era": "années 1540",
+   "year": 1545,
+   "color": "#5f9a86",
+   "icon": "⛪",
+   "guide": {
+    "name": "Parlamente",
+    "icon": "📜"
+   },
+   "intro": [
+    "Bienvenue à Notre-Dame de Sarrance. La crue du Gave a emporté le pont, et nous voilà bloqués jusqu'à ce qu'on le rebâtisse.",
+    "Le matin, Oisille nous lit l'Écriture. L'après-midi, au pré, nous racontons des histoires, mais seulement des histoires véritables.",
+    "Assieds-toi parmi les devisants. Après chaque nouvelle, on débat : montre-nous que tu sais interpréter."
+   ],
+   "outro": [
+    "Tu as tenu ta place dans le débat. Hircan lui-même n'a rien trouvé à redire !",
+    "Voici ta page. La porte suivante s'ouvre sur la cour de Louis XIV : là-bas, tout le monde porte un masque."
+   ],
+   "quests": [
+    {
+     "title": "Marguerite et son temps",
+     "qs": [
+      {
+       "q": "Quel lien unit Marguerite de Navarre à François Ier ?",
+       "o": [
+        "Elle est sa sœur aînée",
+        "Elle est sa fille",
+        "Elle est sa mère",
+        "Elle est son épouse"
+       ],
+       "x": "Sœur aînée et confidente du roi ; reine de Navarre par son mariage avec Henri d'Albret (1527)."
+      },
+      {
+       "q": "Combien de nouvelles compte le recueil inachevé ?",
+       "o": [
+        "72, sur 100 prévues",
+        "100, comme Boccace",
+        "50, sur 70 prévues",
+        "70, sur 72 prévues"
+       ],
+       "x": "Recueil posthume et inachevé."
+      },
+      {
+       "q": "Quelle partie est au programme ?",
+       "o": [
+        "Le Prologue et les journées 1 et 2",
+        "Le Prologue et les journées 1 à 4",
+        "Les journées 3 à 7, sans le Prologue",
+        "Le Prologue et la journée 7"
+       ],
+       "x": "Édition Nicole Cazauran, Folio classique."
+      },
+      {
+       "q": "Pourquoi le titre « Heptaméron » ?",
+       "o": [
+        "Il compte sept journées",
+        "Il compte sept devisants",
+        "Il traite des sept péchés",
+        "Il fut écrit en sept ans"
+       ],
+       "x": "Titre donné par Claude Gruget en 1559 : le recueil inachevé compte sept journées."
+      },
+      {
+       "q": "Marguerite de Navarre est une calviniste.",
+       "tf": false,
+       "x": "Piège ! Évangélisme n'est pas protestantisme : elle meurt catholique."
+      },
+      {
+       "q": "Qui publie la première édition, en 1558, sous le titre Histoires des amants fortunés ?",
+       "o": [
+        "Pierre Boaistuau",
+        "Claude Gruget",
+        "Guillaume Briçonnet",
+        "Lefèvre d'Étaples"
+       ],
+       "x": "Sans nom d'auteur et réorganisée."
+      },
+      {
+       "q": "Quelle œuvre de Marguerite est attaquée par la Sorbonne ?",
+       "o": [
+        "Le Miroir de l'âme pécheresse",
+        "Les Marguerites de la Marguerite",
+        "Le Triomphe de l'Agneau",
+        "Les Prisons"
+       ],
+       "x": "Le Miroir de l'âme pécheresse (1531). Marguerite soutient le cercle de Meaux, qui veut réformer l'Église de l'intérieur."
+      }
+     ]
+    },
+    {
+     "title": "Devisants, amour et foi",
+     "qs": [
+      {
+       "q": "Où sont bloqués les devisants ?",
+       "o": [
+        "À l'abbaye de Sarrance",
+        "Aux bains de Cauterets",
+        "Au château de Pau",
+        "Au monastère de Lourdes"
+       ],
+       "x": "L'abbaye Notre-Dame de Sarrance. Ils reviennent des bains de Cauterets quand la crue du Gave les surprend."
+      },
+      {
+       "q": "Qui lit l'Écriture sainte chaque matin ?",
+       "o": [
+        "Oisille",
+        "Parlamente",
+        "Hircan",
+        "Saffredent"
+       ],
+       "x": "Le matin, la parole de Dieu ; l'après-midi, la parole des hommes."
+      },
+      {
+       "q": "Quelle règle distingue ce projet du Décaméron de Boccace ?",
+       "o": [
+        "Ne raconter que des histoires vraies",
+        "Raconter uniquement en vers",
+        "Ne faire parler que des femmes",
+        "Raconter dix nouvelles par jour"
+       ],
+       "x": "Le pacte de vérité, sans « hommes de lettres » qui embelliraient."
+      },
+      {
+       "q": "Quel est le couple marié parmi les devisants ?",
+       "o": [
+        "Hircan et Parlamente",
+        "Saffredent et Oisille",
+        "Dagoucin et Longarine",
+        "Simontaut et Ennasuite"
+       ],
+       "x": "Leur couple nourrit le débat entre hommes et femmes."
+      },
+      {
+       "q": "Qu'est-ce que le parfait amour ?",
+       "o": [
+        "Un amour chaste et constant, qui mène à Dieu",
+        "Un désir naturel, que l'honneur doit cacher",
+        "Un amour conjugal, fondé sur l'intérêt",
+        "Un amour courtois, fondé sur l'adultère"
+       ],
+       "x": "Inspiré de Ficin et Castiglione : l'amour d'une créature est une échelle vers Dieu."
+      },
+      {
+       "q": "Associe chaque nouvelle à son sujet.",
+       "m": [
+        [
+         "Nouvelle 2",
+         "La muletière d'Amboise : mourir plutôt que céder"
+        ],
+        [
+         "Nouvelle 4",
+         "Se taire pour préserver sa réputation"
+        ],
+        [
+         "Nouvelle 5",
+         "La batelière et les cordeliers"
+        ],
+        [
+         "Nouvelle 9",
+         "Le parfait amour jusqu'à la mort"
+        ]
+       ],
+       "x": "Honneur, violence faite aux femmes, satire des cordeliers, parfait amour."
+      },
+      {
+       "q": "Qui sont les cibles favorites de la satire religieuse ?",
+       "o": [
+        "Les cordeliers (franciscains)",
+        "Les jacobins (dominicains)",
+        "Les bénédictins (moines noirs)",
+        "Les chartreux (ermites)"
+       ],
+       "x": "Gourmands, lubriques, hypocrites : une religion des apparences dénoncée au nom de la foi intérieure."
+      },
+      {
+       "q": "À la fin d'un débat, le dernier à parler « donne sa voix » au conteur suivant.",
+       "tf": true,
+       "x": "Le sens n'est jamais imposé : il naît de la confrontation des points de vue."
+      }
+     ]
+    },
+    {
+     "title": "Le débat critique",
+     "qs": [
+      {
+       "q": "Associe chaque critique à son idée.",
+       "m": [
+        [
+         "Lucien Febvre",
+         "Amour sacré, amour profane (1944)"
+        ],
+        [
+         "Philippe de Lajarte",
+         "La naissance du récit moderne"
+        ],
+        [
+         "Gisèle Mathieu-Castellani",
+         "La conversation conteuse"
+        ],
+        [
+         "Patricia Cholakian",
+         "Écrire la violence sexuelle, honneur et silence"
+        ]
+       ],
+       "x": "Quatre lectures majeures à citer en dissertation."
+      },
+      {
+       "q": "Quelle est l'idée de Michel Jeanneret dans Le Défi des signes (1994) ?",
+       "o": [
+        "Une crise de l'interprétation des signes",
+        "Une théologie de la grâce efficace",
+        "Une imitation directe de Boccace",
+        "Une rhétorique du discours oral"
+       ],
+       "x": "Jeanneret, Le Défi des signes (1994) : les apparences trompent, Dieu seul voit les cœurs."
+      },
+      {
+       "q": "Quelle notion de Bakhtine éclaire les débats des devisants ?",
+       "o": [
+        "Le dialogisme",
+        "Le carnaval",
+        "Le chronotope",
+        "Le bas corporel"
+       ],
+       "x": "Le dialogisme (polyphonie) : plusieurs voix, sans qu'aucune n'écrase les autres."
+      },
+      {
+       "q": "Quel ouvrage de Todorov (1969) permet de comparer avec le modèle de Boccace ?",
+       "o": [
+        "Grammaire du Décaméron",
+        "Poétique de la prose",
+        "Introduction à la littérature fantastique",
+        "Figures III"
+       ],
+       "x": "Les structures narratives du recueil-modèle."
+      },
+      {
+       "q": "À quoi sert Figures III de Genette pour l'Heptaméron ?",
+       "o": [
+        "Analyser le récit enchâssé",
+        "Dater les nouvelles",
+        "Étudier la métrique",
+        "Retrouver les sources"
+       ],
+       "x": "Emboîtement Prologue / nouvelle / débat."
+      },
+      {
+       "q": "Qui est l'éditrice du texte au programme ?",
+       "o": [
+        "Nicole Cazauran",
+        "Gisèle Mathieu-Castellani",
+        "Patricia Cholakian",
+        "Marguerite Yourcenar"
+       ],
+       "x": "Elle est aussi l'autrice d'une synthèse de référence (1976)."
+      }
+     ]
+    },
+    {
+     "title": "Mission grammaire : la parole des devisants",
+     "grammar": true,
+     "qs": [
+      {
+       "q": "« Oisille propose qu'on lise l'Écriture chaque matin. » Quelle subordonnée ?",
+       "o": [
+        "Complétive",
+        "Relative",
+        "Interrogative indirecte",
+        "Circonstancielle de but"
+       ],
+       "x": "Complétive au subjonctif : « que » n'a pas de fonction dans la subordonnée ; verbe de volonté → subjonctif."
+      },
+      {
+       "q": "« Les devisants restent à Sarrance parce que le pont est emporté. » Quelle valeur ?",
+       "o": [
+        "Circonstancielle de cause",
+        "Circonstancielle de conséquence",
+        "Circonstancielle de but",
+        "Complétive"
+       ],
+       "x": "Parce que + indicatif."
+      },
+      {
+       "q": "« Oisille, la plus âgée des dames, lit l'Écriture. » Fonction de « la plus âgée des dames » ?",
+       "o": [
+        "Apposition",
+        "Épithète liée",
+        "Complément du nom",
+        "Attribut du sujet"
+       ],
+       "x": "GN détaché qui précise un nom, supprimable."
+      },
+      {
+       "q": "« Les devisants se sont … des histoires. » (raconter)",
+       "o": [
+        "raconté",
+        "racontés",
+        "racontées",
+        "racontée"
+       ],
+       "x": "« se » est COI (raconter à soi), le COD « des histoires » est placé après : pas d'accord."
+      },
+      {
+       "q": "« La nouvelle que Parlamente a … émeut Hircan. » (raconter)",
+       "o": [
+        "racontée",
+        "raconté",
+        "racontés",
+        "racontées"
+       ],
+       "x": "COD antéposé « que » = la nouvelle : accord au féminin singulier."
+      },
+      {
+       "q": "« Les devisants » : quel procédé fait d'un participe présent un nom ?",
+       "o": [
+        "La conversion",
+        "La composition",
+        "La dérivation suffixale",
+        "L'emprunt"
+       ],
+       "x": "Changement de catégorie sans changer la forme."
+      },
+      {
+       "q": "« Heptaméron » (grec hepta, sept + hêmera, jour) : quel procédé ?",
+       "o": [
+        "Composition savante (grec)",
+        "Dérivation suffixale (latin)",
+        "Conversion (grec)",
+        "Emprunt (italien)"
+       ],
+       "x": "Hepta (sept) + hêmera (jour) : composition savante, calquée sur Décaméron."
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "n": "Lucien Febvre",
+     "w": "Autour de l'Heptaméron (1944)",
+     "i": "Comment une femme pieuse peut écrire des contes licencieux",
+     "u": "L'unité de l'œuvre : foi et récits profanes"
+    },
+    {
+     "n": "Nicole Cazauran",
+     "w": "L'Heptaméron de Marguerite de Navarre (1976)",
+     "i": "Synthèse de référence (éditrice du texte)",
+     "u": "Structure, devisants, sources"
+    },
+    {
+     "n": "Philippe de Lajarte",
+     "w": "« L'Heptaméron et la naissance du récit moderne » (1975)",
+     "i": "Le récit se détache de l'exemplum",
+     "u": "La nouvelle comme objet d'interprétation",
+     "r": 1
+    },
+    {
+     "n": "Gisèle Mathieu-Castellani",
+     "w": "La Conversation conteuse (1992)",
+     "i": "Le recueil comme conversation",
+     "u": "Rôle des débats, polyphonie"
+    },
+    {
+     "n": "Michel Jeanneret",
+     "w": "Le Défi des signes (1994)",
+     "i": "Crise de l'interprétation à la Renaissance",
+     "u": "Apparences trompeuses, Dieu seul voit les cœurs"
+    },
+    {
+     "n": "Patricia Cholakian",
+     "w": "Rape and Writing in the Heptaméron (1991)",
+     "i": "Écrire la violence sexuelle",
+     "u": "Nouvelles 2, 4, 10 ; honneur et silence"
+    },
+    {
+     "n": "Mikhaïl Bakhtine",
+     "w": "Problèmes de la poétique de Dostoïevski (1970)",
+     "i": "Dialogisme, polyphonie",
+     "u": "Aucune voix ne détient la vérité"
+    },
+    {
+     "n": "Tzvetan Todorov",
+     "w": "Grammaire du Décaméron (1969)",
+     "i": "Structures narratives du recueil-modèle",
+     "u": "Comparer avec Boccace"
+    },
+    {
+     "n": "Gérard Genette",
+     "w": "Figures III (1972)",
+     "i": "Niveaux narratifs, récit enchâssé",
+     "u": "Emboîtement Prologue / nouvelle / débat"
+    }
+   ]
+  },
+  {
+   "id": "labruyere",
+   "name": "La Cour de Versailles",
+   "work": "La Bruyère, Les Caractères (V-XI)",
+   "era": "1688",
+   "year": 1688,
+   "color": "#a07ab5",
+   "icon": "👑",
+   "guide": {
+    "name": "Ménalque le distrait",
+    "icon": "🎩"
+   },
+   "intro": [
+    "Ah, bonjour… ou bonsoir ? J'ai mis ma perruque à l'envers et je t'ai pris·e pour mon valet. Je suis Ménalque, le distrait du livre XI.",
+    "Ici, à la cour, tout est signe : un regard du prince fait ou défait une fortune.",
+    "Monsieur de La Bruyère nous peint par fragments. Saurais-tu lire les signes mieux que moi ? Ce n'est pas difficile…"
+   ],
+   "outro": [
+    "Bravo ! Tu as tout retenu, et moi j'ai déjà oublié pourquoi j'étais venu.",
+    "Prends cette page avant que je ne l'égare. La porte suivante mène au Paris de la Régence, où l'argent décide de tout."
+   ],
+   "quests": [
+    {
+     "title": "L'auteur et le livre",
+     "qs": [
+      {
+       "q": "Quand paraît la première édition des Caractères, et avec quel texte ?",
+       "o": [
+        "1688, après la traduction de Théophraste",
+        "1665, après les Maximes de La Rochefoucauld",
+        "1670, après les Pensées de Pascal",
+        "1694, après le Dictionnaire de l'Académie"
+       ],
+       "x": "Publié anonymement ; neuf éditions jusqu'en 1696, sans cesse augmentées."
+      },
+      {
+       "q": "Au service de quelle famille La Bruyère est-il précepteur ?",
+       "o": [
+        "Les Condé",
+        "Les Bourbon-Conti",
+        "Les Colbert",
+        "Les Fouquet"
+       ],
+       "x": "Les Condé : précepteur du duc de Bourbon depuis 1684, il observe de près la haute aristocratie."
+      },
+      {
+       "q": "Quels livres sont au programme ?",
+       "o": [
+        "Les livres V à XI",
+        "Les livres I à IV",
+        "Les livres XII à XVI",
+        "Les seize livres"
+       ],
+       "x": "De « la société et la conversation » à « l'homme ». Édition Emmanuel Bury."
+      },
+      {
+       "q": "Associe chaque livre à son titre.",
+       "m": [
+        [
+         "Livre V",
+         "De la société et de la conversation"
+        ],
+        [
+         "Livre VI",
+         "Des biens de fortune"
+        ],
+        [
+         "Livre VIII",
+         "De la cour"
+        ],
+        [
+         "Livre XI",
+         "De l'homme"
+        ]
+       ],
+       "x": "VII : la ville ; IX : les grands ; X : le souverain."
+      },
+      {
+       "q": "Dans la Querelle des Anciens et des Modernes, La Bruyère est…",
+       "o": [
+        "du côté des Anciens",
+        "du côté des Modernes",
+        "neutre",
+        "le chef des Modernes"
+       ],
+       "x": "Il est élu à l'Académie française en 1693."
+      },
+      {
+       "q": "Au XVIIe siècle, un « moraliste » est un moralisateur.",
+       "tf": false,
+       "x": "Le moraliste observe et décrit les mœurs, sans forcément faire la morale."
+      },
+      {
+       "q": "Quelle différence entre La Rochefoucauld et La Bruyère ?",
+       "o": [
+        "La Rochefoucauld généralise en maximes ; La Bruyère peint des types",
+        "La Rochefoucauld peint des types ; La Bruyère généralise en maximes",
+        "Tous deux écrivent des portraits narratifs et suivis",
+        "Tous deux écrivent des maximes sans aucun portrait"
+       ],
+       "x": "La Bruyère est plus descriptif, plus attentif aux signes sociaux."
+      }
+     ]
+    },
+    {
+     "title": "Portraits et fragments",
+     "qs": [
+      {
+       "q": "Pourquoi les portraits portent-ils des noms grecs ?",
+       "o": [
+        "Pour peindre des types universels",
+        "Pour imiter les auteurs anciens",
+        "Pour cacher des noms de ministres",
+        "Pour amuser par l'exotisme"
+       ],
+       "x": "La Bruyère a refusé les « clés », même si le public s'en amusait."
+      },
+      {
+       "q": "Quelle est la chute du portrait de Giton ?",
+       "o": [
+        "« Il est riche. »",
+        "« Il est pauvre. »",
+        "« Il est mort. »",
+        "« Il est noble. »"
+       ],
+       "x": "Le parallèle Giton / Phédon (livre VI) : l'argent façonne jusqu'à la manière de respirer."
+      },
+      {
+       "q": "Associe chaque portrait à sa manie.",
+       "m": [
+        [
+         "Ménalque",
+         "Le distrait et ses bévues"
+        ],
+        [
+         "Arrias",
+         "Parle de tout, démenti par celui qui a vu"
+        ],
+        [
+         "Acis",
+         "Son jargon précieux"
+        ],
+        [
+         "Phédon",
+         "Le pauvre qui s'efface"
+        ]
+       ],
+       "x": "Chaque portrait pousse une manie jusqu'à l'automatisme (Bergson)."
+      },
+      {
+       "q": "Remets dans l'ordre l'ascension des livres V à XI.",
+       "ord": [
+        "La conversation (V)",
+        "L'argent (VI)",
+        "La ville (VII)",
+        "La cour (VIII)",
+        "Les grands (IX)",
+        "Le souverain (X)",
+        "L'homme (XI)"
+       ],
+       "x": "Un ordre sous le désordre apparent des remarques."
+      },
+      {
+       "q": "La Bruyère est un précurseur de la Révolution.",
+       "tf": false,
+       "x": "Piège ! Sa critique est morale (vertu, religion), pas politique. Il dénonce les abus, pas l'ordre des choses."
+      },
+      {
+       "q": "Qu'est-ce que la parataxe ?",
+       "o": [
+        "La juxtaposition sans mot de liaison",
+        "L'opposition de deux termes",
+        "La répétition en tête de phrase",
+        "La reprise inversée de deux termes"
+       ],
+       "x": "À distinguer de l'asyndète : absence de coordination dans une énumération."
+      },
+      {
+       "q": "Qu'est-ce qu'une hypotypose ?",
+       "o": [
+        "Une description qui met la scène sous les yeux",
+        "Une juxtaposition de propositions sans liaison",
+        "Une opposition de deux termes dans la phrase",
+        "Une répétition d'un mot en début de phrase"
+       ],
+       "x": "Le portrait donne à voir, au présent."
+      }
+     ]
+    },
+    {
+     "title": "Le débat critique",
+     "qs": [
+      {
+       "q": "Associe chaque critique à son idée.",
+       "m": [
+        [
+         "Roland Barthes",
+         "Le monde découpé en signes, écriture de la variation"
+        ],
+        [
+         "Paul Bénichou",
+         "La « démolition du héros »"
+        ],
+        [
+         "Doris Kirsch",
+         "Le « style cruel »"
+        ],
+        [
+         "Norbert Elias",
+         "La société de cour, l'étiquette"
+        ]
+       ],
+       "x": "Quatre clés : signes, morale, style, sociologie."
+      },
+      {
+       "q": "Quelle idée Erving Goffman apporte-t-il à la lecture du livre VIII ?",
+       "o": [
+        "La vie sociale comme mise en scène",
+        "Le désir comme imitation d'un rival",
+        "Le texte lu selon une attente",
+        "Le discours comme pluralité de voix"
+       ],
+       "x": "La Mise en scène de la vie quotidienne : le paraître, les masques."
+      },
+      {
+       "q": "Qui parle d'« une gêne technique à l'égard des fragments » ?",
+       "o": [
+        "Pascal Quignard",
+        "Marc Escola",
+        "Louis Van Delft",
+        "Emmanuel Bury"
+       ],
+       "x": "Le fragment, entre liberté et inachèvement (1986)."
+      },
+      {
+       "q": "Quel est le livre de Louis Van Delft de 1971 ?",
+       "o": [
+        "La Bruyère moraliste",
+        "Morales du grand siècle",
+        "La Société de cour",
+        "Littérature et politesse"
+       ],
+       "x": "Puis Le Moraliste classique (1982) : situer La Bruyère dans la tradition."
+      },
+      {
+       "q": "Emmanuel Bury, Littérature et politesse (1996), éclaire surtout…",
+       "o": [
+        "Le livre V : la conversation",
+        "Le livre X : le souverain",
+        "Le livre XVI : les esprits forts",
+        "Le livre VI : les biens de fortune"
+       ],
+       "x": "Bury est aussi l'éditeur du texte au programme."
+      },
+      {
+       "q": "Qui étudie l'herméneutique et la rhétorique du discontinu chez La Bruyère (2001) ?",
+       "o": [
+        "Marc Escola",
+        "Roland Barthes",
+        "Doris Kirsch",
+        "Paul Bénichou"
+       ],
+       "x": "Lire le fragment et les liens entre remarques."
+      }
+     ]
+    },
+    {
+     "title": "Mission grammaire : les signes de la cour",
+     "grammar": true,
+     "qs": [
+      {
+       "q": "« Il est riche. » Nature et fonction de « riche » ?",
+       "o": [
+        "Adjectif, attribut du sujet",
+        "Adjectif, épithète",
+        "Nom, COD",
+        "Adverbe, complément circonstanciel"
+       ],
+       "x": "Relié au sujet par le verbe d'état « être »."
+      },
+      {
+       "q": "« Il parle, il rit, il s'emporte. » Quelle valeur du présent ?",
+       "o": [
+        "Présent de description",
+        "Présent d'énonciation",
+        "Présent de narration",
+        "Présent de futur proche"
+       ],
+       "x": "Présent de description et de vérité générale : il fait du portrait un type intemporel."
+      },
+      {
+       "q": "« Ménalque ouvre sa porte, puis il la referme. » Nature et fonction de « la » ?",
+       "o": [
+        "Pronom personnel, COD",
+        "Déterminant, article",
+        "Pronom personnel, COI",
+        "Pronom relatif, COD"
+       ],
+       "x": "Il reprend « sa porte » et complète directement « referme »."
+      },
+      {
+       "q": "« Le courtisan leur sourit. » Nature de « leur » ?",
+       "o": [
+        "Pronom personnel",
+        "Déterminant possessif",
+        "Pronom possessif",
+        "Adjectif qualificatif"
+       ],
+       "x": "Pronom personnel COI. Piège classique : « leurs gestes » serait un déterminant possessif."
+      },
+      {
+       "q": "« Le courtisan, qui dissimule, surveille ses gestes. » Quelle relative ?",
+       "o": [
+        "Relative explicative",
+        "Relative déterminative",
+        "Relative substantive",
+        "Complétive"
+       ],
+       "x": "Relative explicative (appositive) : détachée par des virgules, supprimable."
+      },
+      {
+       "q": "« Les courtisans que le prince regarde sont ravis. » Fonction de « que » ?",
+       "o": [
+        "COD de « regarde »",
+        "Sujet de « regarde »",
+        "Conjonction sans fonction",
+        "Attribut de « courtisans »"
+       ],
+       "x": "Pronom relatif : il occupe une fonction dans la relative (déterminative ici)."
+      },
+      {
+       "q": "Laquelle de ces phrases est construite en parataxe ?",
+       "o": [
+        "« Il entre ; il salue ; il s'assied. »",
+        "« Il entre et il salue. »",
+        "« Il salue parce qu'il entre. »",
+        "« Quand il entre, il salue. »"
+       ],
+       "x": "Juxtaposition sans mot de liaison."
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "n": "Roland Barthes",
+     "w": "« La Bruyère » (Essais critiques, 1964)",
+     "i": "Le monde découpé en signes ; écriture de la variation",
+     "u": "La forme fragmentaire, le portrait comme lecture de signes",
+     "r": 1
+    },
+    {
+     "n": "Louis Van Delft",
+     "w": "La Bruyère moraliste (1971)",
+     "i": "Définition du moraliste, l'anthropologie classique",
+     "u": "Situer La Bruyère dans la tradition"
+    },
+    {
+     "n": "Paul Bénichou",
+     "w": "Morales du grand siècle (1948)",
+     "i": "« Démolition du héros » par les moralistes",
+     "u": "Critique des grands et des valeurs nobles"
+    },
+    {
+     "n": "Doris Kirsch",
+     "w": "La Bruyère ou le style cruel (1977)",
+     "i": "Un style qui épingle et réduit",
+     "u": "Analyse stylistique des portraits"
+    },
+    {
+     "n": "Marc Escola",
+     "w": "La Bruyère (2001)",
+     "i": "Herméneutique et rhétorique du discontinu",
+     "u": "Lire le fragment, les liens entre remarques"
+    },
+    {
+     "n": "Pascal Quignard",
+     "w": "Une gêne technique à l'égard des fragments (1986)",
+     "i": "Le fragment, entre liberté et inachèvement",
+     "u": "Réflexion sur la forme brève"
+    },
+    {
+     "n": "Emmanuel Bury",
+     "w": "Littérature et politesse (1996)",
+     "i": "L'honnête homme, la conversation",
+     "u": "Livre V : société et conversation"
+    },
+    {
+     "n": "Norbert Elias",
+     "w": "La Société de cour (1969)",
+     "i": "Étiquette, distinction, autocontrainte",
+     "u": "Livre VIII : la cour comme système"
+    },
+    {
+     "n": "Erving Goffman",
+     "w": "La Mise en scène de la vie quotidienne (1973)",
+     "i": "La vie sociale comme représentation",
+     "u": "Le paraître, les masques"
+    },
+    {
+     "n": "Henri Bergson",
+     "w": "Le Rire (1900)",
+     "i": "La raideur mécanique fait rire",
+     "u": "Ménalque, Arrias : la manie comme automatisme"
+    }
+   ]
+  },
+  {
+   "id": "manon",
+   "name": "Paris sous la Régence",
+   "work": "Prévost, Manon Lescaut",
+   "era": "1715 – 1723",
+   "year": 1720,
+   "color": "#c25a64",
+   "icon": "🎲",
+   "guide": {
+    "name": "L'homme de qualité",
+    "icon": "🪶"
+   },
+   "intro": [
+    "Je suis Renoncour, l'homme de qualité. J'ai croisé à Pacy un convoi de filles qu'on déportait vers l'Amérique, et parmi elles une jeune femme d'une beauté troublante.",
+    "Un jeune homme la suivait, désespéré. Deux ans plus tard, à Calais, il m'a tout raconté.",
+    "Mais méfie-toi : il plaide sa cause. Sauras-tu démêler le récit du chevalier des Grieux ?"
+   ],
+   "outro": [
+    "Tu as lu ce récit comme il faut le lire : avec émotion, mais sans croire tout ce que dit le narrateur.",
+    "Voici ta page. La porte suivante mène à Charleville, en 1870, chez un poète de seize ans aux poches crevées."
+   ],
+   "quests": [
+    {
+     "title": "Prévost et la Régence",
+     "qs": [
+      {
+       "q": "De quel ensemble Manon Lescaut forme-t-il le tome VII ?",
+       "o": [
+        "Les Mémoires d'un homme de qualité",
+        "Le Pour et Contre, périodique",
+        "Cleveland, ou le Philosophe anglais",
+        "Le Doyen de Killerine"
+       ],
+       "x": "Les Mémoires et aventures d'un homme de qualité qui s'est retiré du monde (1731), tome VII."
+      },
+      {
+       "q": "Qu'ajoute l'édition révisée de 1753 ?",
+       "o": [
+        "L'épisode du prince italien",
+        "L'épisode du duel avec Synnelet",
+        "L'épisode de la prison de Saint-Lazare",
+        "L'épisode de la rencontre à Amiens"
+       ],
+       "x": "Une révision du texte de 1731."
+      },
+      {
+       "q": "Sous quelle période se déroule l'action ?",
+       "o": [
+        "La Régence (1715-1723)",
+        "La Fronde (1648-1653)",
+        "La Révolution (1789-1799)",
+        "Le Consulat (1799-1804)"
+       ],
+       "x": "Paris des plaisirs et du jeu, déportation de filles vers la Louisiane."
+      },
+      {
+       "q": "Quel événement financier marque la Régence ?",
+       "o": [
+        "La banqueroute du système de Law",
+        "La création de la Banque de France",
+        "La faillite de Fouquet",
+        "Le krach de 1929"
+       ],
+       "x": "Spéculation et banqueroute : l'argent au cœur du roman."
+      },
+      {
+       "q": "Le livre fut saisi en France à sa parution.",
+       "tf": true,
+       "x": "Le roman émeut en faveur des amants plus qu'il ne les condamne."
+      },
+      {
+       "q": "Qui a étudié le « dilemme du roman » au XVIIIe siècle ?",
+       "o": [
+        "Georges May",
+        "Jean Sgard",
+        "Henri Coulet",
+        "René Démoris"
+       ],
+       "x": "Le roman se défend en se disant vrai (mémoires) et moral (exemple)."
+      },
+      {
+       "q": "De quel romancier anglais Prévost est-il le traducteur ?",
+       "o": [
+        "Richardson",
+        "Defoe",
+        "Swift",
+        "Fielding"
+       ],
+       "x": "Prévost est aussi journaliste (Le Pour et Contre)."
+      }
+     ]
+    },
+    {
+     "title": "Le récit de des Grieux",
+     "qs": [
+      {
+       "q": "Où Renoncour rencontre-t-il des Grieux, puis où l'écoute-t-il ?",
+       "o": [
+        "À Pacy, puis à Calais",
+        "À Amiens, puis à Paris",
+        "Au Havre, puis à La Nouvelle-Orléans",
+        "À Calais, puis à Pacy"
+       ],
+       "x": "Récit cadre puis récit enchâssé."
+      },
+      {
+       "q": "Qui est Tiberge ?",
+       "o": [
+        "L'ami vertueux de des Grieux",
+        "Le frère joueur de Manon",
+        "Le rival riche et âgé",
+        "Le père sévère de des Grieux"
+       ],
+       "x": "Tiberge, l'ami vertueux, rappelle des Grieux à la religion : la passion est une faute."
+      },
+      {
+       "q": "Pourquoi Manon trahit-elle des Grieux ?",
+       "o": [
+        "Par peur de manquer d'argent",
+        "Parce qu'elle ne l'aime pas",
+        "Par vengeance",
+        "Sur ordre de son frère seulement"
+       ],
+       "x": "L'argent est le vrai moteur du roman ; sa fidélité de cœur est réelle."
+      },
+      {
+       "q": "Remets les rivaux de des Grieux dans l'ordre du roman.",
+       "ord": [
+        "M. de B…",
+        "G… M… père",
+        "G… M… fils",
+        "Synnelet"
+       ],
+       "x": "Le cycle : bonheur, manque d'argent, trahison, châtiment, réconciliation."
+      },
+      {
+       "q": "Comment qualifie-t-on des Grieux comme narrateur ?",
+       "o": [
+        "Homodiégétique",
+        "Hétérodiégétique",
+        "Omniscient",
+        "Externe"
+       ],
+       "x": "Homodiégétique : le narrateur est personnage de son histoire (Genette)."
+      },
+      {
+       "q": "« Hélas ! que ne le marquais-je un jour plus tôt ! » Quel procédé narratif ?",
+       "o": [
+        "Une prolepse",
+        "Une analepse",
+        "Une ellipse",
+        "Une pause"
+       ],
+       "x": "Une prolepse : annonce de la suite. Le jeune homme agit, le narrateur regrette."
+      },
+      {
+       "q": "Où meurt Manon ?",
+       "o": [
+        "Dans le désert, près de La Nouvelle-Orléans",
+        "À l'Hôpital général, dans le Paris de la Régence",
+        "Sur le navire qui l'emporte vers l'Amérique",
+        "Dans une auberge de Calais, près du port"
+       ],
+       "x": "Des Grieux l'enterre de ses mains."
+      },
+      {
+       "q": "L'« Avis de l'auteur » présente l'histoire comme un « exemple terrible de la force des passions ».",
+       "tf": true,
+       "x": "Mais attention : il ne faut pas prendre cette morale au pied de la lettre."
+      }
+     ]
+    },
+    {
+     "title": "Le débat critique",
+     "qs": [
+      {
+       "q": "Associe chaque critique à son idée.",
+       "m": [
+        [
+         "René Démoris",
+         "Le Silence de Manon : elle ne parle presque pas"
+        ],
+        [
+         "Jean Rousset",
+         "Narcisse romancier : le je qui se regarde"
+        ],
+        [
+         "Jean-Paul Sermain",
+         "Le roman comme argumentation"
+        ],
+        [
+         "Denis de Rougemont",
+         "La passion fatale, du mythe de Tristan"
+        ]
+       ],
+       "x": "Manon est un blanc que chaque lecteur remplit (Démoris)."
+      },
+      {
+       "q": "Que permet René Girard de lire dans le roman ?",
+       "o": [
+        "Le désir triangulaire",
+        "La passion comme mythe de Tristan",
+        "Le quotidien mêlé au tragique",
+        "Le roman comme plaidoyer"
+       ],
+       "x": "Girard : le désir triangulaire. Les rivaux relancent la passion de des Grieux."
+      },
+      {
+       "q": "Sur quelle scène Auerbach s'arrête-t-il dans Mimésis ?",
+       "o": [
+        "Un souper interrompu",
+        "La mort de Manon",
+        "La rencontre à Amiens",
+        "Le duel avec Synnelet"
+       ],
+       "x": "Le quotidien (repas, argent, logement) mêlé au tragique."
+      },
+      {
+       "q": "Qui a écrit Prévost romancier (1968) ?",
+       "o": [
+        "Jean Sgard",
+        "Henri Coulet",
+        "Georges May",
+        "Jean Rousset"
+       ],
+       "x": "Situer Manon dans l'ensemble des romans de Prévost."
+      },
+      {
+       "q": "Il faut prendre la morale de l'« Avis de l'auteur » au pied de la lettre.",
+       "tf": false,
+       "x": "Piège ! Le roman émeut en faveur des amants : c'est ce qui le rendit suspect."
+      },
+      {
+       "q": "Quel débat religieux traverse le livre sans être tranché ?",
+       "o": [
+        "Jansénisme contre morale de la liberté",
+        "Catholicisme contre protestantisme",
+        "Jésuitisme contre déisme",
+        "Évangélisme contre Sorbonne"
+       ],
+       "x": "Jansénisme (la grâce manque) contre morale de la liberté : fatalité ou faute ?"
+      }
+     ]
+    },
+    {
+     "title": "Mission grammaire : le plaidoyer",
+     "grammar": true,
+     "qs": [
+      {
+       "q": "« J'avais marqué le temps de mon départ d'Amiens. » Temps de « avais marqué » ?",
+       "o": [
+        "Plus-que-parfait",
+        "Passé composé",
+        "Passé antérieur",
+        "Conditionnel passé"
+       ],
+       "x": "Auxiliaire à l'imparfait + participe passé."
+      },
+      {
+       "q": "Dans la même phrase, fonction de « de mon départ » ?",
+       "o": [
+        "Complément du nom « temps »",
+        "COI de « marquer »",
+        "Complément circonstanciel de temps",
+        "Complément d'agent"
+       ],
+       "x": "Introduit par une préposition, il complète un nom."
+      },
+      {
+       "q": "« Hélas ! » : quelle nature ?",
+       "o": [
+        "Interjection",
+        "Adverbe",
+        "Conjonction",
+        "Nom"
+       ],
+       "x": "Classe invariable qui exprime une émotion."
+      },
+      {
+       "q": "« Que ne le marquais-je un jour plus tôt ! » Nature et fonction de « le » ?",
+       "o": [
+        "Pronom personnel, COD",
+        "Article défini",
+        "Pronom personnel, COI",
+        "Pronom démonstratif, sujet"
+       ],
+       "x": "Il reprend « le temps de mon départ »."
+      },
+      {
+       "q": "« Les filles que Renoncour a … passer à Pacy. » (voir)",
+       "o": [
+        "vues",
+        "vu",
+        "vus",
+        "vue"
+       ],
+       "x": "Participe de perception + infinitif : accord, car ce sont les filles qui passent."
+      },
+      {
+       "q": "« Des Grieux se demande si Manon l'aime encore. » Quelle subordonnée ?",
+       "o": [
+        "Interrogative indirecte totale",
+        "Circonstancielle de condition",
+        "Complétive",
+        "Interrogative indirecte partielle"
+       ],
+       "x": "Verbe de sens interrogatif + « si », réponse oui/non."
+      },
+      {
+       "q": "« Manon et des Grieux se sont … de Paris. » (enfuir)",
+       "o": [
+        "enfuis",
+        "enfui",
+        "enfuies",
+        "enfuie"
+       ],
+       "x": "Verbe essentiellement pronominal : accord avec le sujet (masculin pluriel l'emporte)."
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "n": "Jean Sgard",
+     "w": "Prévost romancier (1968)",
+     "i": "L'œuvre de Prévost, ses thèmes et ses structures",
+     "u": "Situer Manon dans l'ensemble des romans de Prévost"
+    },
+    {
+     "n": "Jean Rousset",
+     "w": "Narcisse romancier (1973)",
+     "i": "Le roman à la 1re personne, le je qui se regarde",
+     "u": "Le narrateur, le double regard"
+    },
+    {
+     "n": "René Démoris",
+     "w": "Le Silence de Manon (1995)",
+     "i": "Manon ne parle pas, le roman la tait",
+     "u": "Manon comme énigme, la place du lecteur",
+     "r": 1
+    },
+    {
+     "n": "Jean-Paul Sermain",
+     "w": "Rhétorique et roman au XVIIIe siècle (1985)",
+     "i": "Le roman comme argumentation",
+     "u": "Le récit-plaidoyer de des Grieux"
+    },
+    {
+     "n": "Georges May",
+     "w": "Le Dilemme du roman au XVIIIe siècle (1963)",
+     "i": "Le roman entre morale et vraisemblance",
+     "u": "L'« Avis de l'auteur », le souci d'exemplarité"
+    },
+    {
+     "n": "Henri Coulet",
+     "w": "Le Roman jusqu'à la Révolution (1967)",
+     "i": "Histoire du genre",
+     "u": "Contexte, filiations"
+    },
+    {
+     "n": "Denis de Rougemont",
+     "w": "L'Amour et l'Occident (1939)",
+     "i": "La passion fatale, de Tristan au roman",
+     "u": "Fatalité, obstacle, mort"
+    },
+    {
+     "n": "René Girard",
+     "w": "Mensonge romantique et vérité romanesque (1961)",
+     "i": "Le désir triangulaire, la médiation",
+     "u": "Les rivaux qui relancent la passion"
+    },
+    {
+     "n": "Erich Auerbach",
+     "w": "Mimésis (1946)",
+     "i": "La représentation du réel en Occident",
+     "u": "Le quotidien mêlé au tragique"
+    },
+    {
+     "n": "Gérard Genette",
+     "w": "Figures III (1972)",
+     "i": "Voix, niveaux narratifs",
+     "u": "Récit cadre et récit enchâssé"
+    }
+   ]
+  },
+  {
+   "id": "rimbaud",
+   "name": "La route de Douai",
+   "work": "Rimbaud, Recueil Demeny et Poésies",
+   "era": "1870 – 1871",
+   "year": 1870,
+   "color": "#6a8fc4",
+   "icon": "🌙",
+   "guide": {
+    "name": "Le poète fugueur",
+    "icon": "🎒"
+   },
+   "intro": [
+    "Salut. Je m'en vais, les poings dans mes poches crevées. Charleville m'étouffe : la mère, l'Église, l'Empire.",
+    "J'ai fugué à Paris, on m'a enfermé à Mazas. À Douai, je recopie mes poèmes pour Paul Demeny.",
+    "Le poète doit se faire voyant. Toi, sauras-tu me suivre jusqu'au Bateau ivre ?"
+   ],
+   "outro": [
+    "Tu as les semelles de vent, toi aussi ! « Je est un autre » : peut-être que l'autre, c'était toi.",
+    "Voici ta page. La dernière porte du programme ouvre sur Haïti, au pied d'une citadelle immense."
+   ],
+   "quests": [
+    {
+     "title": "Une année de fugues",
+     "qs": [
+      {
+       "q": "Qu'est-ce que le Recueil Demeny ?",
+       "o": [
+        "22 poèmes copiés à Douai pour Paul Demeny",
+        "22 poèmes publiés à Paris par Rimbaud",
+        "22 poèmes envoyés à Banville pour le Parnasse",
+        "22 poèmes recopiés par Verlaine à Londres"
+       ],
+       "x": "On l'appelait longtemps « Cahier de Douai »."
+      },
+      {
+       "q": "Qui est le professeur et mentor de Rimbaud à Charleville ?",
+       "o": [
+        "Georges Izambard",
+        "Paul Demeny",
+        "Théodore de Banville",
+        "Paul Verlaine"
+       ],
+       "x": "Ses tantes recueillent Rimbaud à Douai."
+      },
+      {
+       "q": "À qui Rimbaud envoie-t-il trois poèmes en mai 1870 ?",
+       "o": [
+        "Théodore de Banville",
+        "Victor Hugo",
+        "Paul Verlaine",
+        "Leconte de Lisle"
+       ],
+       "x": "Théodore de Banville, chef de file du Parnasse : Rimbaud espère être publié dans le Parnasse contemporain."
+      },
+      {
+       "q": "Remets les événements dans l'ordre.",
+       "ord": [
+        "Envoi de poèmes à Banville (mai 1870)",
+        "Début de la guerre franco-prussienne (juillet 1870)",
+        "Fugue à Paris et prison de Mazas (fin août 1870)",
+        "Copie du Recueil Demeny à Douai (octobre 1870)",
+        "La Commune de Paris (mars-mai 1871)",
+        "Départ pour Paris chez Verlaine (septembre 1871)"
+       ],
+       "x": "En un an, de l'imitation brillante à la poétique de la révolte."
+      },
+      {
+       "q": "Le « Cahier de Douai » est un recueil publié par Rimbaud.",
+       "tf": false,
+       "x": "Piège ! C'est une copie remise à un ami ; on parle aujourd'hui de Recueil Demeny."
+      },
+      {
+       "q": "Quelles sont les dates des lettres du Voyant ?",
+       "o": [
+        "13 et 15 mai 1871",
+        "13 et 15 mai 1870",
+        "1er et 2 janvier 1871",
+        "15 et 17 septembre 1871"
+       ],
+       "x": "13 mai 1871 à Izambard, 15 mai 1871 à Demeny."
+      },
+      {
+       "q": "Dans quelle prison Rimbaud est-il enfermé après sa première fugue ?",
+       "o": [
+        "Mazas",
+        "Saint-Lazare",
+        "La Bastille",
+        "La Conciergerie"
+       ],
+       "x": "Arrêté à Paris fin août 1870."
+      }
+     ]
+    },
+    {
+     "title": "Révolte et voyance",
+     "qs": [
+      {
+       "q": "Que signifie « Je est un autre » ?",
+       "o": [
+        "Le poète assiste à l'éclosion de sa pensée",
+        "Le poète doit prendre un pseudonyme",
+        "Le poète parle à la place d'un ami",
+        "Le poète doit imiter ses prédécesseurs"
+       ],
+       "x": "D'où le « long, immense et raisonné dérèglement de tous les sens »."
+      },
+      {
+       "q": "Qui Rimbaud salue-t-il comme « le premier voyant, roi des poètes » ?",
+       "o": [
+        "Baudelaire",
+        "Hugo",
+        "Musset",
+        "Banville"
+       ],
+       "x": "Tout en lui reprochant une forme encore trop sage."
+      },
+      {
+       "q": "Quel romantique Rimbaud rejette-t-il surtout ?",
+       "o": [
+        "Musset",
+        "Hugo",
+        "Lamartine",
+        "Vigny"
+       ],
+       "x": "Il règle ses comptes avec la tradition."
+      },
+      {
+       "q": "Associe chaque poème à son premier vers.",
+       "m": [
+        [
+         "Ma Bohème",
+         "« Je m'en allais, les poings dans mes poches crevées »"
+        ],
+        [
+         "Sensation",
+         "« Par les soirs bleus d'été, j'irai dans les sentiers »"
+        ],
+        [
+         "Roman",
+         "« On n'est pas sérieux, quand on a dix-sept ans »"
+        ],
+        [
+         "Le Bateau ivre",
+         "« Comme je descendais des Fleuves impassibles »"
+        ]
+       ],
+       "x": "La marche, la liberté du corps, l'ironie, la dérive."
+      },
+      {
+       "q": "Associe chaque poème à sa cible satirique.",
+       "m": [
+        [
+         "Rages de Césars",
+         "Napoléon III vaincu"
+        ],
+        [
+         "À la musique",
+         "La bourgeoisie"
+        ],
+        [
+         "Le Mal",
+         "Dieu qui s'endort au bruit des prières"
+        ],
+        [
+         "Les Assis",
+         "Les bibliothécaires soudés à leurs chaises"
+        ]
+       ],
+       "x": "Empire, bourgeoisie, religion, institutions."
+      },
+      {
+       "q": "De quoi Vénus Anadyomène est-il la parodie ?",
+       "o": [
+        "Du blason et de la naissance de Vénus",
+        "D'un sonnet de Ronsard sur la rose",
+        "D'une élégie de Lamartine sur le lac",
+        "D'une image d'Épinal sur la guerre"
+       ],
+       "x": "Un contre-blason, jusqu'à la chute obscène."
+      },
+      {
+       "q": "Quelle est la chute du Dormeur du val ?",
+       "o": [
+        "« Il a deux trous rouges au côté droit. »",
+        "« Ô que ma quille éclate ! »",
+        "« Je est un autre. »",
+        "« Il est riche. »"
+       ],
+       "x": "La réponse la plus célèbre à la guerre."
+      },
+      {
+       "q": "Quelle est la forme du Bateau ivre ?",
+       "o": [
+        "100 alexandrins en quatrains",
+        "Un sonnet en alexandrins",
+        "Des octosyllabes à rimes plates",
+        "Un poème en prose"
+       ],
+       "x": "Écrit à l'été 1871 : la voyance mise en images, puis la fatigue."
+      }
+     ]
+    },
+    {
+     "title": "Le débat critique",
+     "qs": [
+      {
+       "q": "Associe chaque critique à son idée.",
+       "m": [
+        [
+         "Steve Murphy",
+         "Le premier Rimbaud est déjà subversif"
+        ],
+        [
+         "Kristin Ross",
+         "La Commune comme expérience de l'espace social"
+        ],
+        [
+         "Étiemble",
+         "Démonter le mythe de Rimbaud"
+        ],
+        [
+         "Hugo Friedrich",
+         "Baudelaire, Rimbaud, Mallarmé fondent la modernité"
+        ]
+       ],
+       "x": "Se méfier des lectures biographiques (Étiemble)."
+      },
+      {
+       "q": "Quel ouvrage étudie la métrique exacte de Rimbaud ?",
+       "o": [
+        "Théorie du vers (Cornulier)",
+        "Poésie et profondeur (Richard)",
+        "Le Mythe de Rimbaud (Étiemble)",
+        "Rimbaud par lui-même (Bonnefoy)"
+       ],
+       "x": "Césures, rejets, analyse du vers."
+      },
+      {
+       "q": "Quelle approche Jean-Pierre Richard adopte-t-il (« la poésie du devenir ») ?",
+       "o": [
+        "La critique thématique",
+        "La sociologie de la littérature",
+        "La métrique et la versification",
+        "La biographie critique"
+       ],
+       "x": "L'imaginaire de l'eau, de la marche, de l'élan."
+      },
+      {
+       "q": "Qui a écrit Rimbaud par lui-même (1961) ?",
+       "o": [
+        "Yves Bonnefoy",
+        "Michel Murat",
+        "Jean-Luc Steinmetz",
+        "Steve Murphy"
+       ],
+       "x": "L'exigence d'une vie et d'une parole vraies."
+      },
+      {
+       "q": "Qui est l'éditeur du texte au programme (GF) ?",
+       "o": [
+        "Jean-Luc Steinmetz",
+        "Michel Murat",
+        "Benoît de Cornulier",
+        "Kristin Ross"
+       ],
+       "x": "Aussi auteur d'une biographie critique (1991)."
+      },
+      {
+       "q": "Quel ouvrage propose une synthèse sur les formes et les styles (2002) ?",
+       "o": [
+        "L'Art de Rimbaud de Michel Murat",
+        "Structure de la poésie moderne",
+        "Le Premier Rimbaud",
+        "Une question de présence"
+       ],
+       "x": "Versification, genres, évolution."
+      }
+     ]
+    },
+    {
+     "title": "Mission grammaire : le vers disloqué",
+     "grammar": true,
+     "qs": [
+      {
+       "q": "« On n'est pas sérieux, quand on a dix-sept ans. » Que est « quand on a dix-sept ans » ?",
+       "o": [
+        "Une circonstancielle de temps",
+        "Une relative déterminative",
+        "Une complétive conjonctive",
+        "Une interrogative indirecte"
+       ],
+       "x": "Introduite par « quand », mobile, à l'indicatif."
+      },
+      {
+       "q": "Dans ce vers, fonction de « sérieux » ?",
+       "o": [
+        "Attribut du sujet « on »",
+        "Épithète",
+        "Apposition",
+        "Complément circonstanciel de manière"
+       ],
+       "x": "Relié au sujet par le verbe d'état « être »."
+      },
+      {
+       "q": "« Par les soirs bleus d'été, j'irai dans les sentiers. » Temps de « irai » ?",
+       "o": [
+        "Futur simple",
+        "Conditionnel présent",
+        "Présent",
+        "Futur antérieur"
+       ],
+       "x": "Le poète se projette dans la marche."
+      },
+      {
+       "q": "« Je m'en allais, les poings dans mes poches crevées. » Temps de « allais » ?",
+       "o": [
+        "Imparfait",
+        "Passé simple",
+        "Présent",
+        "Plus-que-parfait"
+       ],
+       "x": "L'imparfait du vagabondage, répété, sans fin."
+      },
+      {
+       "q": "« Il a deux trous rouges au côté droit. » Fonction de « rouges » ?",
+       "o": [
+        "Épithète liée",
+        "Attribut du sujet",
+        "Attribut du COD",
+        "Apposition"
+       ],
+       "x": "Adjectif accolé au nom."
+      },
+      {
+       "q": "« Comme je descendais des Fleuves impassibles » : valeur de « comme » ?",
+       "o": [
+        "Conjonction, valeur temporelle",
+        "Adverbe, valeur exclamative",
+        "Conjonction, valeur comparative",
+        "Conjonction, valeur causale"
+       ],
+       "x": "« Comme » + imparfait : conjonction de subordination marquant la simultanéité."
+      },
+      {
+       "q": "Qu'est-ce qu'un rejet ?",
+       "o": [
+        "Un élément bref rejeté au début du vers suivant",
+        "Un élément bref placé en fin de vers, qui appartient au vers suivant",
+        "Une coupe à l'hémistiche",
+        "Une rime pauvre"
+       ],
+       "x": "Le contre-rejet est l'inverse : en fin de vers."
+      },
+      {
+       "q": "Le e muet final d'un mot, devant un mot qui commence par une voyelle…",
+       "o": [
+        "ne compte pas",
+        "compte toujours",
+        "compte double",
+        "compte s'il est accentué"
+       ],
+       "x": "Il ne compte pas devant voyelle (élision) ni en fin de vers ; il compte devant consonne à l'intérieur du vers."
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "n": "Yves Bonnefoy",
+     "w": "Rimbaud par lui-même (1961)",
+     "i": "L'exigence d'une vie et d'une parole vraies",
+     "u": "Lire la révolte comme quête existentielle"
+    },
+    {
+     "n": "Jean-Pierre Richard",
+     "w": "« Rimbaud ou la poésie du devenir » (1955)",
+     "i": "Critique thématique : élan, matière, mouvement",
+     "u": "L'imaginaire de l'eau, de la marche, de l'élan"
+    },
+    {
+     "n": "Steve Murphy",
+     "w": "Le Premier Rimbaud (1990)",
+     "i": "Les premiers poèmes sont déjà subversifs, codés",
+     "u": "Lire la satire politique sous l'apparente sagesse",
+     "r": 1
+    },
+    {
+     "n": "Kristin Ross",
+     "w": "Rimbaud, la Commune de Paris… (1988)",
+     "i": "La Commune comme expérience de l'espace social",
+     "u": "Poèmes de 1871, politique de la poésie"
+    },
+    {
+     "n": "Benoît de Cornulier",
+     "w": "Théorie du vers (1982)",
+     "i": "La métrique exacte de Rimbaud, Verlaine, Mallarmé",
+     "u": "Césures, rejets, analyse du vers"
+    },
+    {
+     "n": "Michel Murat",
+     "w": "L'Art de Rimbaud (2002)",
+     "i": "Synthèse sur les formes et les styles",
+     "u": "Versification, genres, évolution"
+    },
+    {
+     "n": "Étiemble",
+     "w": "Le Mythe de Rimbaud (1952-1961)",
+     "i": "Démonter les légendes autour de Rimbaud",
+     "u": "Se méfier des lectures biographiques"
+    },
+    {
+     "n": "Hugo Friedrich",
+     "w": "Structure de la poésie moderne (1956)",
+     "i": "Baudelaire, Rimbaud, Mallarmé fondent la modernité",
+     "u": "Dissonance, obscurité, rupture"
+    },
+    {
+     "n": "Jean-Luc Steinmetz",
+     "w": "Arthur Rimbaud. Une question de présence (1991)",
+     "i": "Biographie critique (éditeur du texte)",
+     "u": "Contexte précis des poèmes"
+    }
+   ]
+  },
+  {
+   "id": "cesaire",
+   "name": "La Citadelle",
+   "work": "Césaire, La Tragédie du roi Christophe",
+   "era": "1811 – 1820",
+   "year": 1811,
+   "color": "#d2a743",
+   "icon": "🏰",
+   "guide": {
+    "name": "Hugonin",
+    "icon": "🃏"
+   },
+   "intro": [
+    "Hé hé ! Bienvenue au royaume du Nord ! Moi, c'est Hugonin, le fou du roi. Je dis la vérité en riant, c'est moins dangereux.",
+    "Le roi Christophe fait bâtir là-haut une citadelle à défier le temps. Il veut prouver au monde la grandeur de son peuple.",
+    "Mais qui porte les pierres ? Réponds bien, ou je te fais duc de la Marmelade !"
+   ],
+   "outro": [
+    "Tu as compris la tragédie : la grandeur et la faute du roi viennent de la même source.",
+    "Voici la dernière page des œuvres. Il ne te reste qu'une porte : celle du Concours. Et la Salle de grammaire t'attend toujours."
+   ],
+   "quests": [
+    {
+     "title": "Haïti et la négritude",
+     "qs": [
+      {
+       "q": "Qui fonde la négritude avec Césaire ?",
+       "o": [
+        "Senghor et Damas",
+        "Fanon et Glissant",
+        "Sartre et Breton",
+        "Senghor et Fanon"
+       ],
+       "x": "Mouvement littéraire et politique des années 1930."
+      },
+      {
+       "q": "Quand la pièce est-elle publiée et créée ?",
+       "o": [
+        "Publiée en 1963, créée en 1964",
+        "Publiée en 1939, créée en 1941",
+        "Publiée en 1950, créée en 1956",
+        "Publiée en 1966, créée en 1970"
+       ],
+       "x": "Publiée en 1963 chez Présence Africaine, créée en 1964 au festival de Salzbourg (mise en scène de Jean-Marie Serreau)."
+      },
+      {
+       "q": "Quand Haïti proclame-t-il son indépendance ?",
+       "o": [
+        "Le 1er janvier 1804",
+        "Le 14 juillet 1791",
+        "Le 22 août 1791",
+        "Le 1er janvier 1811"
+       ],
+       "x": "La première république noire."
+      },
+      {
+       "q": "Qui conduit successivement la révolte de Saint-Domingue ?",
+       "o": [
+        "Toussaint Louverture, puis Dessalines",
+        "Pétion, puis Christophe",
+        "Dessalines, puis Toussaint Louverture",
+        "Christophe, puis Pétion"
+       ],
+       "x": "Révolte de 1791, abolition, résistance à l'expédition de Napoléon."
+      },
+      {
+       "q": "Associe chaque œuvre de Césaire à son sujet.",
+       "m": [
+        [
+         "La Tragédie du roi Christophe",
+         "Haïti après l'indépendance"
+        ],
+        [
+         "Une saison au Congo (1966)",
+         "Lumumba"
+        ],
+        [
+         "Une tempête (1969)",
+         "Réécriture de Shakespeare"
+        ],
+        [
+         "Cahier d'un retour au pays natal (1939)",
+         "Le poème fondateur de la négritude"
+        ]
+       ],
+       "x": "Les trois premières forment la trilogie de la décolonisation."
+      },
+      {
+       "q": "La pièce ne parle que d'Haïti au XIXe siècle.",
+       "tf": false,
+       "x": "Piège ! Elle parle aussi, et surtout, de l'Afrique des années 1960 et des pouvoirs post-coloniaux."
+      },
+      {
+       "q": "Sous quel nom Christophe se fait-il couronner roi du Nord en 1811 ?",
+       "o": [
+        "Henri Ier",
+        "Christophe Ier",
+        "Jacques Ier",
+        "Toussaint Ier"
+       ],
+       "x": "Il règne de 1811 à 1820."
+      }
+     ]
+    },
+    {
+     "title": "Le roi et son peuple",
+     "qs": [
+      {
+       "q": "Que montre le prologue ?",
+       "o": [
+        "Un combat de coqs commenté",
+        "Le couronnement du roi",
+        "La construction de la Citadelle",
+        "Une messe à la cathédrale"
+       ],
+       "x": "Un combat de coqs nommés Christophe et Pétion : la politique comme spectacle (Brecht)."
+      },
+      {
+       "q": "Qui est Pétion ?",
+       "o": [
+        "Le président de la république du Sud",
+        "Le chef de la garde du roi Christophe",
+        "Le fils et héritier du roi Christophe",
+        "Le général de l'expédition française"
+       ],
+       "x": "Pétion, président mulâtre de la république du Sud : plus libéral mais complaisant."
+      },
+      {
+       "q": "Remets la structure de la pièce dans l'ordre.",
+       "ord": [
+        "Prologue : le combat de coqs",
+        "Acte I : couronnement et création d'une noblesse",
+        "Acte II : la Citadelle et le travail forcé",
+        "Acte III : la paralysie, l'abandon, le suicide"
+       ],
+       "x": "Prologue + trois actes, avec des intermèdes."
+      },
+      {
+       "q": "Qui est Hugonin ?",
+       "o": [
+        "Le fou du roi, parasite et vaudouisant",
+        "Le maître de cérémonies venu de France",
+        "Le chef de l'armée, fidèle jusqu'au bout",
+        "Le prêtre qui préside au couronnement"
+       ],
+       "x": "Il dit la vérité en riant et accompagne la chute du roi."
+      },
+      {
+       "q": "Quels titres de noblesse comiques Christophe distribue-t-il ?",
+       "o": [
+        "Duc de la Marmelade, comte de Limonade",
+        "Duc de Bourbon, comte de Provence",
+        "Marquis de Carabas, duc de Guise",
+        "Prince de Sans-Souci, baron du Cap"
+       ],
+       "x": "Noms de lieux haïtiens réellement donnés par Christophe : le mimétisme de l'Europe."
+      },
+      {
+       "q": "Qu'est-ce que l'hubris ?",
+       "o": [
+        "La démesure du héros tragique",
+        "La purgation des passions",
+        "La reconnaissance finale",
+        "Le chœur antique"
+       ],
+       "x": "La catharsis, elle, est la purgation de la terreur et de la pitié."
+      },
+      {
+       "q": "À quel dramaturge renvoie la distanciation du présentateur ?",
+       "o": [
+        "Brecht",
+        "Racine",
+        "Ionesco",
+        "Shakespeare"
+       ],
+       "x": "Des procédés qui empêchent l'identification et invitent à juger."
+      },
+      {
+       "q": "Quel monument Christophe fait-il bâtir ?",
+       "o": [
+        "La Citadelle Laferrière",
+        "Le fort de Joux",
+        "La Citadelle de Saint-Marc",
+        "Le fort Dauphin"
+       ],
+       "x": "Aussi le palais de Sans-Souci."
+      }
+     ]
+    },
+    {
+     "title": "Le débat critique",
+     "qs": [
+      {
+       "q": "Associe chaque référence à son idée.",
+       "m": [
+        [
+         "Fanon, Peau noire, masques blancs",
+         "Le désir d'imiter le Blanc"
+        ],
+        [
+         "Fanon, Les Damnés de la terre",
+         "Les « mésaventures de la conscience nationale »"
+        ],
+        [
+         "Jan Kott",
+         "Le « grand mécanisme » du pouvoir"
+        ],
+        [
+         "Édouard Glissant",
+         "Langue, histoire et mémoire antillaises"
+        ]
+       ],
+       "x": "Christophe, roi shakespearien et figure de la décolonisation."
+      },
+      {
+       "q": "Qu'est-ce qu'« Orphée noir » de Sartre (1948) ?",
+       "o": [
+        "La préface d'une anthologie de Senghor",
+        "Une pièce de théâtre sur la négritude",
+        "Un essai sur la révolution haïtienne",
+        "Un recueil de poèmes de Sartre"
+       ],
+       "x": "Pour situer Césaire et la négritude."
+      },
+      {
+       "q": "Quel ouvrage raconte la révolution de Saint-Domingue ?",
+       "o": [
+        "Les Jacobins noirs (C. L. R. James)",
+        "Le Discours antillais (Glissant)",
+        "Orphée noir (Sartre)",
+        "Les Damnés de la terre (Fanon)"
+       ],
+       "x": "1938, traduit en 1949 : le contexte historique."
+      },
+      {
+       "q": "Selon le Discours sur le colonialisme (1950), la colonisation…",
+       "o": [
+        "« décivilise » le colonisateur",
+        "civilise le colonisé",
+        "est un fait purement économique",
+        "a pris fin en 1804"
+       ],
+       "x": "L'héritage de violence qui pèse sur Christophe."
+      },
+      {
+       "q": "Qui signe la première grande présentation de l'œuvre de Césaire (1962) ?",
+       "o": [
+        "Lilyan Kesteloot",
+        "Romuald Fonkoua",
+        "Édouard Glissant",
+        "Frantz Fanon"
+       ],
+       "x": "L'unité poésie / théâtre / politique."
+      },
+      {
+       "q": "Qui est l'auteur d'une biographie critique de Césaire (2010) ?",
+       "o": [
+        "Romuald Fonkoua",
+        "Lilyan Kesteloot",
+        "C. L. R. James",
+        "Jan Kott"
+       ],
+       "x": "Le contexte de l'écriture de la pièce."
+      }
+     ]
+    },
+    {
+     "title": "Mission grammaire : les pierres du roi",
+     "grammar": true,
+     "qs": [
+      {
+       "q": "« La pièce a été créée par Jean-Marie Serreau. » Fonction de « par Jean-Marie Serreau » ?",
+       "o": [
+        "Complément d'agent",
+        "Complément circonstanciel de moyen",
+        "COI",
+        "Complément du nom"
+       ],
+       "x": "Voix passive : il serait sujet de la phrase active."
+      },
+      {
+       "q": "« La Citadelle que Christophe a … bâtir. » (faire)",
+       "o": [
+        "fait",
+        "faite",
+        "faits",
+        "faites"
+       ],
+       "x": "Le participe passé « fait » suivi d'un infinitif reste invariable."
+      },
+      {
+       "q": "« Bien que Christophe veuille libérer son peuple, il l'opprime. » Quelle subordonnée ?",
+       "o": [
+        "Circonstancielle concessive, au subjonctif",
+        "Circonstancielle de cause, à l'indicatif",
+        "Complétive, au subjonctif",
+        "Circonstancielle de condition"
+       ],
+       "x": "Bien que, quoique, encore que + subjonctif."
+      },
+      {
+       "q": "« Il fait bâtir la Citadelle pour que le monde respecte son peuple. » Quelle valeur ?",
+       "o": [
+        "But",
+        "Conséquence",
+        "Cause",
+        "Temps"
+       ],
+       "x": "Circonstancielle de but (finale) : pour que, afin que + subjonctif."
+      },
+      {
+       "q": "« Le Sénat juge Christophe trop ambitieux. » Fonction de « trop ambitieux » ?",
+       "o": [
+        "Attribut du COD",
+        "Attribut du sujet",
+        "Épithète",
+        "Apposition"
+       ],
+       "x": "Il qualifie le COD par l'intermédiaire d'un verbe attributif (juger, trouver, rendre)."
+      },
+      {
+       "q": "« Décoloniser » : comment le mot est-il formé ?",
+       "o": [
+        "Par dérivation",
+        "Par composition",
+        "Par conversion",
+        "Par emprunt"
+       ],
+       "x": "Dérivation : préfixe dé- + base + suffixe verbal. Le préfixe nuance le sens sans changer la catégorie."
+      },
+      {
+       "q": "« Le roi, abandonné de tous, se tue. » Fonction de « de tous » ?",
+       "o": [
+        "Complément d'agent",
+        "Complément du nom",
+        "COI",
+        "Complément circonstanciel de lieu"
+       ],
+       "x": "Avec certains participes, le complément d'agent est introduit par « de »."
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "n": "Frantz Fanon",
+     "w": "Peau noire, masques blancs (1952)",
+     "i": "L'aliénation du colonisé, le désir d'imiter le Blanc",
+     "u": "La cour copiée sur l'Europe, les titres de noblesse",
+     "r": 1
+    },
+    {
+     "n": "Frantz Fanon",
+     "w": "Les Damnés de la terre (1961)",
+     "i": "Les « mésaventures de la conscience nationale »",
+     "u": "Le pouvoir post-colonial qui trahit la libération"
+    },
+    {
+     "n": "Aimé Césaire",
+     "w": "Discours sur le colonialisme (1950)",
+     "i": "La colonisation « décivilise » le colonisateur",
+     "u": "L'héritage de violence qui pèse sur Christophe"
+    },
+    {
+     "n": "Jean-Paul Sartre",
+     "w": "« Orphée noir » (1948)",
+     "i": "Préface à l'anthologie de Senghor ; la négritude",
+     "u": "Situer Césaire et la négritude"
+    },
+    {
+     "n": "C. L. R. James",
+     "w": "Les Jacobins noirs (1938)",
+     "i": "Histoire de la révolution de Saint-Domingue",
+     "u": "Le contexte historique"
+    },
+    {
+     "n": "Lilyan Kesteloot",
+     "w": "Aimé Césaire (1962)",
+     "i": "Première grande présentation de l'œuvre",
+     "u": "L'unité poésie / théâtre / politique"
+    },
+    {
+     "n": "Romuald Fonkoua",
+     "w": "Aimé Césaire (2010)",
+     "i": "Biographie critique",
+     "u": "Contexte de l'écriture de la pièce"
+    },
+    {
+     "n": "Jan Kott",
+     "w": "Shakespeare notre contemporain (1962)",
+     "i": "Le « grand mécanisme » du pouvoir",
+     "u": "Christophe en roi shakespearien"
+    },
+    {
+     "n": "Bertolt Brecht",
+     "w": "Petit Organon pour le théâtre (1948)",
+     "i": "Théâtre épique, distanciation",
+     "u": "Prologue, présentateur, intermèdes"
+    },
+    {
+     "n": "Édouard Glissant",
+     "w": "Le Discours antillais (1981)",
+     "i": "Histoire, langue et identité antillaises",
+     "u": "La langue et la mémoire collective"
+    }
+   ]
+  }
+ ],
+ "grammarHall": {
+  "name": "La Salle de grammaire",
+  "icon": "✒️",
+  "color": "#86aecb",
+  "guide": {
+   "name": "Maître Lancelot",
+   "icon": "🦉"
+  },
+  "intro": [
+   "Entre, entre. Ici on forge les outils de l'épreuve de grammaire : natures, fonctions, subordonnées, accords, conjugaison, lexique.",
+   "Chaque atelier réussi te rapporte des pièces. Et si tu les réussis tous, je t'ouvrirai la bibliothèque secrète de Port-Royal."
+  ],
+  "topics": [
+   {
+    "title": "Les 9 natures",
+    "qs": [
+     {
+      "q": "Combien de natures (classes) grammaticales distingue-t-on ?",
+      "o": [
+       "9 : 5 variables, 4 invariables",
+       "8 : 4 variables, 4 invariables",
+       "10 : 5 variables, 5 invariables",
+       "9 : 4 variables, 5 invariables"
+      ],
+      "x": "Variables : déterminant, nom, adjectif, pronom, verbe. Invariables : préposition, adverbe, conjonction, interjection."
+     },
+     {
+      "q": "Laquelle de ces classes est invariable ?",
+      "o": [
+       "La préposition",
+       "Le pronom",
+       "Le déterminant",
+       "L'adjectif"
+      ],
+      "x": "À, de, dans, pour, avec, sans, par…"
+     },
+     {
+      "q": "« Il pleut, car le ciel est noir. » Nature de « car » ?",
+      "o": [
+       "Conjonction de coordination",
+       "Conjonction de subordination",
+       "Adverbe",
+       "Préposition"
+      ],
+      "x": "Mais, ou, et, donc, or, ni, car."
+     },
+     {
+      "q": "« Le livre dont je parle. » Nature de « dont » ?",
+      "o": [
+       "Pronom relatif",
+       "Conjonction de subordination",
+       "Préposition",
+       "Adverbe"
+      ],
+      "x": "Il reprend l'antécédent « livre » et a une fonction dans la relative."
+     },
+     {
+      "q": "« Il sort rarement. » Nature de « rarement » ?",
+      "o": [
+       "Adverbe",
+       "Adjectif",
+       "Préposition",
+       "Interjection"
+      ],
+      "x": "Il modifie le verbe."
+     },
+     {
+      "q": "« Ils ont pris leurs livres. » Nature de « leurs » ?",
+      "o": [
+       "Déterminant possessif",
+       "Pronom personnel",
+       "Pronom possessif",
+       "Adjectif qualificatif"
+      ],
+      "x": "Il actualise le nom « livres ». « Je leur parle » : pronom personnel."
+     },
+     {
+      "q": "« Je pense que tu viendras. » Nature de « que » ?",
+      "o": [
+       "Conjonction de subordination",
+       "Pronom relatif",
+       "Pronom interrogatif",
+       "Adverbe"
+      ],
+      "x": "Il n'a pas de fonction dans la subordonnée (complétive). Dans « le livre que tu lis », c'est un pronom relatif."
+     },
+     {
+      "q": "« Chut ! » : nature ?",
+      "o": [
+       "Interjection",
+       "Adverbe",
+       "Nom",
+       "Verbe"
+      ],
+      "x": "Elle exprime une émotion ou interpelle."
+     }
+    ]
+   },
+   {
+    "title": "Les 8 fonctions",
+    "qs": [
+     {
+      "q": "Qu'est-ce qui distingue le COI du COD ?",
+      "o": [
+       "Le COI est introduit par une préposition",
+       "Le COI est placé avant le verbe",
+       "Le COD peut être supprimé sans gêne",
+       "Le COD est introduit par « à »"
+      ],
+      "x": "COD : verbe + GN directement ; COI : à, de."
+     },
+     {
+      "q": "Quelle propriété caractérise en général le complément circonstanciel ?",
+      "o": [
+       "Il est mobile et supprimable",
+       "Il commande l'accord du verbe",
+       "Il est toujours introduit par « par »",
+       "Il ne peut pas être une proposition"
+      ],
+      "x": "Contrairement au COD et au COI."
+     },
+     {
+      "q": "« Elle semble fatiguée. » Fonction de « fatiguée » ?",
+      "o": [
+       "Attribut du sujet",
+       "Épithète",
+       "COD",
+       "Apposition"
+      ],
+      "x": "Verbe d'état : être, sembler, devenir, paraître, rester."
+     },
+     {
+      "q": "« On trouve ce roman passionnant. » Fonction de « passionnant » ?",
+      "o": [
+       "Attribut du COD",
+       "Attribut du sujet",
+       "Épithète liée",
+       "COD"
+      ],
+      "x": "Verbe attributif : trouver, nommer, rendre, considérer comme."
+     },
+     {
+      "q": "« Le livre de Paul. » Fonction de « de Paul » ?",
+      "o": [
+       "Complément du nom",
+       "COI",
+       "Complément d'agent",
+       "Épithète"
+      ],
+      "x": "Construction prépositionnelle, à la différence de l'épithète."
+     },
+     {
+      "q": "« Fatiguée, elle s'assit. » Fonction de « fatiguée » ?",
+      "o": [
+       "Épithète détachée",
+       "Épithète liée",
+       "Attribut du sujet",
+       "Complément circonstanciel"
+      ],
+      "x": "Séparée par une virgule, avec souvent une valeur circonstancielle (ici, la cause)."
+     },
+     {
+      "q": "« Le roman est lu par les élèves. » Fonction de « par les élèves » ?",
+      "o": [
+       "Complément d'agent",
+       "Complément circonstanciel de moyen",
+       "COI",
+       "Sujet"
+      ],
+      "x": "Il deviendrait sujet à la voix active."
+     },
+     {
+      "q": "« Paris, capitale de la France, est saturée. » Fonction de « capitale de la France » ?",
+      "o": [
+       "Apposition",
+       "Épithète",
+       "Complément du nom",
+       "Attribut"
+      ],
+      "x": "GN détaché qui précise un autre nom, supprimable."
+     }
+    ]
+   },
+   {
+    "title": "Les subordonnées",
+    "qs": [
+     {
+      "q": "Qu'est-ce qui distingue une relative déterminative d'une explicative ?",
+      "o": [
+       "La déterminative restreint l'antécédent",
+       "La déterminative est au subjonctif",
+       "L'explicative n'a pas d'antécédent",
+       "L'explicative commence par « que »"
+      ],
+      "x": "L'explicative, entre virgules, est supprimable sans changer l'extension de l'antécédent."
+     },
+     {
+      "q": "« Qui dort dîne. » Quelle subordonnée ?",
+      "o": [
+       "Relative sans antécédent",
+       "Interrogative indirecte",
+       "Complétive sujet",
+       "Circonstancielle de condition"
+      ],
+      "x": "Relative sans antécédent (substantive), sujet de « dîne »."
+     },
+     {
+      "q": "Dans une complétive, le mot « que »…",
+      "o": [
+       "n'a pas de fonction dans la subordonnée",
+       "est COD du verbe de la subordonnée",
+       "reprend un antécédent de la principale",
+       "est sujet du verbe de la subordonnée"
+      ],
+      "x": "C'est ce qui l'oppose au pronom relatif."
+     },
+     {
+      "q": "Après « vouloir que », la complétive est au…",
+      "o": [
+       "subjonctif",
+       "indicatif",
+       "conditionnel",
+       "infinitif"
+      ],
+      "x": "Volonté, sentiment, doute, nécessité → subjonctif ; dire, penser, croire → indicatif."
+     },
+     {
+      "q": "« Il se demande si l'eau est chaude. » Quelle subordonnée ?",
+      "o": [
+       "Interrogative indirecte totale",
+       "Circonstancielle de condition",
+       "Complétive",
+       "Interrogative indirecte partielle"
+      ],
+      "x": "Verbe interrogatif + si."
+     },
+     {
+      "q": "« Je ne sais pas ce qui est arrivé. » Quelle subordonnée ?",
+      "o": [
+       "Interrogative indirecte partielle",
+       "Relative déterminative",
+       "Complétive",
+       "Interrogative indirecte totale"
+      ],
+      "x": "Mot interrogatif « ce qui » après un verbe de sens interrogatif."
+     },
+     {
+      "q": "Quel mode après « avant que » ?",
+      "o": [
+       "Le subjonctif",
+       "L'indicatif",
+       "Le conditionnel",
+       "Les deux indifféremment"
+      ],
+      "x": "Avant que, jusqu'à ce que + subjonctif ; après que + indicatif."
+     },
+     {
+      "q": "« Il a plu, si bien que le match est annulé. » Quelle valeur ?",
+      "o": [
+       "Conséquence",
+       "But",
+       "Cause",
+       "Concession"
+      ],
+      "x": "Si bien que, de sorte que, au point que + indicatif."
+     }
+    ]
+   },
+   {
+    "title": "Accords du participe",
+    "qs": [
+     {
+      "q": "« Les romans que j'ai … » (lire)",
+      "o": [
+       "lus",
+       "lu",
+       "lue",
+       "lues"
+      ],
+      "x": "Avoir + COD antéposé (« que » = les romans)."
+     },
+     {
+      "q": "« J'ai … ces romans. » (lire)",
+      "o": [
+       "lu",
+       "lus",
+       "lue",
+       "lues"
+      ],
+      "x": "Le COD est placé après : pas d'accord."
+     },
+     {
+      "q": "« Elles sont … tôt. » (arriver)",
+      "o": [
+       "arrivées",
+       "arrivé",
+       "arrivés",
+       "arrivée"
+      ],
+      "x": "Être : accord avec le sujet."
+     },
+     {
+      "q": "« Elles se sont … les mains. » (laver)",
+      "o": [
+       "lavé",
+       "lavées",
+       "lavés",
+       "lavée"
+      ],
+      "x": "Le COD « les mains » est après ; « se » est COI."
+     },
+     {
+      "q": "« Elles se sont … » (laver, sans complément)",
+      "o": [
+       "lavées",
+       "lavé",
+       "lavés",
+       "lavée"
+      ],
+      "x": "« se » est COD antéposé : accord."
+     },
+     {
+      "q": "« Ils se sont … » (parler)",
+      "o": [
+       "parlé",
+       "parlés",
+       "parlée",
+       "parlées"
+      ],
+      "x": "Parler à quelqu'un : « se » est COI, invariable."
+     },
+     {
+      "q": "« Les maisons qu'il a … construire. » (faire)",
+      "o": [
+       "fait",
+       "faites",
+       "faits",
+       "faite"
+      ],
+      "x": "« Fait » suivi d'un infinitif reste invariable."
+     },
+     {
+      "q": "« Elles se sont … de ce jour. » (souvenir)",
+      "o": [
+       "souvenues",
+       "souvenu",
+       "souvenus",
+       "souvenue"
+      ],
+      "x": "Verbe essentiellement pronominal : accord avec le sujet."
+     }
+    ]
+   },
+   {
+    "title": "Conjugaison",
+    "qs": [
+     {
+      "q": "Quel est le temps composé correspondant au passé simple ?",
+      "o": [
+       "Le passé antérieur",
+       "Le plus-que-parfait",
+       "Le passé composé",
+       "Le futur antérieur"
+      ],
+      "x": "Auxiliaire au passé simple + participe passé (il eut fini)."
+     },
+     {
+      "q": "Et celui de l'imparfait ?",
+      "o": [
+       "Le plus-que-parfait",
+       "Le passé antérieur",
+       "Le passé composé",
+       "Le conditionnel passé"
+      ],
+      "x": "J'avais fini."
+     },
+     {
+      "q": "« Qu'il fût » : quel temps ?",
+      "o": [
+       "Subjonctif imparfait",
+       "Passé simple",
+       "Subjonctif présent",
+       "Conditionnel présent"
+      ],
+      "x": "Les 2 temps simples du subjonctif : présent et imparfait."
+     },
+     {
+      "q": "« Que nous eussions parlé » : quel temps ?",
+      "o": [
+       "Subjonctif plus-que-parfait",
+       "Subjonctif passé",
+       "Plus-que-parfait de l'indicatif",
+       "Conditionnel passé"
+      ],
+      "x": "Auxiliaire au subjonctif imparfait + participe passé."
+     },
+     {
+      "q": "« En marchant » : quel mode ?",
+      "o": [
+       "Le gérondif",
+       "Le participe présent",
+       "L'infinitif",
+       "L'indicatif"
+      ],
+      "x": "En + participe présent : simultanéité ou manière, invariable."
+     },
+     {
+      "q": "Quels sont les 3 modes impersonnels ?",
+      "o": [
+       "Infinitif, participe, gérondif",
+       "Indicatif, subjonctif, impératif",
+       "Infinitif, subjonctif, participe",
+       "Participe, gérondif, conditionnel"
+      ],
+      "x": "Ils ne se conjuguent pas en personne."
+     },
+     {
+      "q": "« J'aurais aimé » : quel temps ?",
+      "o": [
+       "Conditionnel passé",
+       "Futur antérieur",
+       "Plus-que-parfait",
+       "Subjonctif passé"
+      ],
+      "x": "Le temps composé du conditionnel présent."
+     }
+    ]
+   },
+   {
+    "title": "Lexique",
+    "qs": [
+     {
+      "q": "Frêle et fragile viennent tous deux du latin fragilis. Comment les appelle-t-on ?",
+      "o": [
+       "Des doublets",
+       "Des homonymes",
+       "Des paronymes",
+       "Des antonymes"
+      ],
+      "x": "Des doublets : frêle (évolution populaire) et fragile (emprunt savant)."
+     },
+     {
+      "q": "« Le déjeuner » (nom formé sur le verbe) : quel procédé ?",
+      "o": [
+       "La conversion",
+       "La dérivation suffixale",
+       "La composition",
+       "L'emprunt"
+      ],
+      "x": "Changement de catégorie sans modifier la forme."
+     },
+     {
+      "q": "« Pomme de terre », « portefeuille » : quel procédé ?",
+      "o": [
+       "La composition",
+       "La dérivation",
+       "La conversion",
+       "L'emprunt savant"
+      ],
+      "x": "Association de lexèmes existants, avec un sens souvent lexicalisé."
+     },
+     {
+      "q": "Une étude qui décrit le sens d'un mot à un moment donné, sans son histoire, est…",
+      "o": [
+       "synchronique",
+       "diachronique",
+       "étymologique",
+       "morphologique"
+      ],
+      "x": "La diachronie étudie l'évolution à travers le temps."
+     },
+     {
+      "q": "Le préfixe…",
+      "o": [
+       "ne change pas la catégorie du mot",
+       "change toujours la catégorie du mot",
+       "se place toujours après le radical",
+       "s'emploie seulement en latin"
+      ],
+      "x": "Re-, dé-, in-, pré-."
+     },
+     {
+      "q": "« Sauvetage » : comment le mot est-il formé ?",
+      "o": [
+       "Radical + suffixe",
+       "Préfixe + radical",
+       "Deux radicaux",
+       "Conversion d'un adjectif"
+      ],
+      "x": "Sauvet- + -age."
+     },
+     {
+      "q": "« Week-end », « sport » : quel procédé ?",
+      "o": [
+       "Emprunt à l'anglais",
+       "Emprunt savant au latin",
+       "Composition française",
+       "Conversion"
+      ],
+      "x": "Emprunts aux langues étrangères, adaptés selon leur ancienneté."
+     },
+     {
+      "q": "« Saisir une idée » : quel sens de « saisir » ?",
+      "o": [
+       "Un sens figuré",
+       "Le sens propre",
+       "Un sens étymologique",
+       "Un néologisme"
+      ],
+      "x": "Sens propre : saisir un objet."
+     }
+    ]
+   }
+  ]
+ },
+ "portRoyal": {
+  "name": "La bibliothèque de Port-Royal",
+  "icon": "🕯️",
+  "note": "Bonus hors fiches de révision, en lien avec ton séminaire de Master 1 sur la grammaire au XVIIe siècle.",
+  "qs": [
+   {
+    "q": "Qui sont les auteurs de la Grammaire générale et raisonnée (1660) ?",
+    "o": [
+     "Arnauld et Lancelot",
+     "Arnauld et Nicole",
+     "Vaugelas et Ménage",
+     "Pascal et Arnauld"
+    ],
+    "x": "Antoine Arnauld et Claude Lancelot, 1660 : la « Grammaire de Port-Royal »."
+   },
+   {
+    "q": "Sur quoi la Grammaire de Port-Royal fonde-t-elle la grammaire ?",
+    "o": [
+     "Sur la raison, commune aux langues",
+     "Sur l'usage, celui de la cour",
+     "Sur l'étymologie, venue du latin",
+     "Sur l'oreille, la prononciation"
+    ],
+    "x": "D'où « générale » (toutes les langues) et « raisonnée »."
+   },
+   {
+    "q": "Pour Port-Royal, quel est le principal usage du verbe ?",
+    "o": [
+     "Signifier l'affirmation",
+     "Exprimer une action",
+     "Marquer le temps",
+     "Désigner une personne"
+    ],
+    "x": "Le verbe affirme le lien entre le sujet et l'attribut."
+   },
+   {
+    "q": "Comment Port-Royal analyse-t-il « Pierre vit » ?",
+    "o": [
+     "« Pierre est vivant »",
+     "« Pierre a la vie »",
+     "« Pierre, vivant »",
+     "« Vit Pierre »"
+    ],
+    "x": "Tout verbe contient le verbe substantif « être » + un attribut : « Pierre vit » = « Pierre est vivant »."
+   },
+   {
+    "q": "Quel ouvrage jumeau paraît en 1662 ?",
+    "o": [
+     "La Logique (Arnauld et Nicole)",
+     "Les Remarques (Vaugelas)",
+     "Le Dictionnaire (Académie)",
+     "Les Provinciales (Pascal)"
+    ],
+    "x": "La « Logique de Port-Royal »."
+   },
+   {
+    "q": "Quel grammairien fonde avant eux la norme sur le « bon usage » (1647) ?",
+    "o": [
+     "Vaugelas",
+     "Malherbe",
+     "Furetière",
+     "Richelet"
+    ],
+    "x": "Vaugelas, Remarques sur la langue françoise (1647) : l'usage de « la plus saine partie de la cour »."
+   }
+  ]
+ },
+ "tips": [
+  "Piège : évangélisme n'est pas protestantisme. Marguerite meurt catholique.",
+  "Piège : le fabliau n'est pas réaliste au sens du XIXe siècle. C'est un réalisme de types.",
+  "Piège : La Bruyère n'est pas un précurseur de la Révolution. Sa critique est morale.",
+  "Piège : ne prends pas l'Avis de l'auteur de Manon Lescaut au pied de la lettre.",
+  "Piège : on dit Recueil Demeny plutôt que « Cahier de Douai ».",
+  "Piège : Le Roi Christophe parle aussi de l'Afrique des années 1960.",
+  "Rappel : avoir + COD placé avant = accord du participe passé.",
+  "Rappel : la relative explicative est entre virgules, la déterminative non.",
+  "Rappel : « que » conjonction n'a pas de fonction ; « que » relatif en a une.",
+  "Rappel : le e muet compte devant consonne, pas devant voyelle ni en fin de vers.",
+  "Rappel : moraliste ≠ moralisateur.",
+  "Rappel : Manon trahit par peur de la pauvreté, pas par absence d'amour.",
+  "Rappel : « Je est un autre » est dans la lettre à Demeny du 15 mai 1871.",
+  "Rappel : Giton : « Il est riche. » Phédon : « Il est pauvre. »",
+  "Rappel : bien que + subjonctif ; après que + indicatif."
+ ],
+ "friendMsgs": {
+  "start": "Léa (promo) : Coucou ! T'as commencé les révisions ? On se motive, une quête par jour minimum 💪",
+  "fabliaux": "Léa (promo) : Les fabliaux c'est fait ?? Trop fort·e. Moi je confonds encore Nykrog et Rychner 😅",
+  "heptameron": "Léa (promo) : Parlamente approuve. Tu veux réviser La Bruyère ensemble demain ?",
+  "labruyere": "Léa (promo) : « Il est riche. » Toi tu vas être riche en points au concours 😏",
+  "manon": "Léa (promo) : Manon terminée ! Pas trop dur le passage en Louisiane ? 🥲",
+  "rimbaud": "Léa (promo) : Rimbaud validé 🌙 Plus que Césaire et le concours !",
+  "cesaire": "Léa (promo) : TOUTES les œuvres ?! Il reste le Concours blanc. Je crois en toi !!"
+ },
+ "guides": {
+  "fabliaux": {
+   "ask": [
+    "Allez, l'ami·e, une devinette de taverne :",
+    "Pour une chope offerte, réponds-moi :",
+    "Les clients parient sur toi. Alors ?"
+   ],
+   "good": [
+    "Ha ! Le plus malin l'emporte, et c'est toi !",
+    "Bien joué ! Même le prêtre n'y aurait vu que du feu.",
+    "Tu as l'engin, toi !"
+   ],
+   "bad": [
+    "Ho ho, tu t'es fait·e berner comme un vilain !",
+    "Raté ! Mais dans un fabliau, le trompeur est souvent trompé.",
+    "Pas grave, ça arrive aux meilleurs jongleurs."
+   ],
+   "jokes": [
+    "Tu connais celle du vilain qui donne sa vache au prêtre ? Elle revient avec une copine. Dieu rend au double !",
+    "Un voleur appelle « Es-tu là ? » et c'est le chien Estula qui répond. Enfin… presque.",
+    "Moi, je finis toujours mes histoires par une morale. Elle n'a souvent aucun rapport, mais ça fait sérieux.",
+    "Si un jour on te bat pour te faire médecin, pense à faire rire la princesse."
+   ],
+   "advice": [
+    "Ne fais pas du fabliau un genre « réaliste » au sens du XIXe siècle : c'est un réalisme de types, au service du rire.",
+    "Le fabliau se moque de tout le monde, mais il ne conteste pas l'ordre du monde. Ne le rends pas révolutionnaire.",
+    "Pour le débat critique : oppose Bédier (genre bourgeois) et Nykrog (burlesque courtois), puis dépasse avec Rychner, pour qui le texte change selon le public.",
+    "Sujet possible : « La morale des fabliaux : leçon, prétexte ou parodie ? » Pense à l'exemplum des sermons."
+   ],
+   "gift": "Du thé ? Dans une taverne ? Bon… à ta santé quand même !",
+   "yes": "Voilà qui me plaît ! Installe-toi près du feu.",
+   "no": "Pas de honte ! Écoute bien mes histoires, tu les connaîtras vite par cœur.",
+   "friend": "Toi, tu es devenu·e un·e habitué·e de la taverne. Je te garde ta place.",
+   "confid": "Entre nous : les fabliaux sont moins bêtes qu'on le croit. Sous le rire, il y a toute la société. Garde ça pour ta copie."
+  },
+  "heptameron": {
+   "ask": [
+    "Les devisants attendent ton avis. Dis-nous :",
+    "Oisille me souffle une question pour toi :",
+    "Avant que Hircan ne réponde, à toi :"
+   ],
+   "good": [
+    "Voilà une parole digne d'être donnée au débat.",
+    "Oisille elle-même hoche la tête.",
+    "Tu as l'esprit juste, comme on dit à la cour de Navarre."
+   ],
+   "bad": [
+    "Hircan rit déjà… mais ne te décourage pas.",
+    "Débattons-en : c'est ainsi que l'on trouve le vrai.",
+    "Non, mais ta réponse aura nourri la discussion."
+   ],
+   "jokes": [
+    "Hircan prétend que les femmes sont rusées. Je lui réponds que c'est lui qui me l'a appris.",
+    "On attend qu'on rebâtisse le pont. À ce rythme, nous aurons raconté cent nouvelles.",
+    "Saffredent a encore donné sa voix à celle qui le flattait le plus.",
+    "Le matin l'Écriture, l'après-midi les histoires. Le soir… on se dispute sur les histoires."
+   ],
+   "advice": [
+    "Évangélisme n'est pas protestantisme : Marguerite meurt catholique.",
+    "Le sens d'une nouvelle n'est jamais imposé : il naît du débat des devisants. Pense au dialogisme de Bakhtine.",
+    "N'oublie pas le pacte de vérité : les devisants ne racontent que des histoires véritables, sans rhétorique d'« hommes de lettres ».",
+    "Sujet possible : « Peut-on parler d'une œuvre féministe ? » Pense à Cholakian et aux nouvelles 2, 4 et 10."
+   ],
+   "gift": "Un thé chaud, au bord du Gave… Merci, c'est une délicate attention.",
+   "yes": "Parfait. Assieds-toi dans l'herbe, près de nous.",
+   "no": "Alors écoute d'abord. Le débat t'apprendra le reste.",
+   "friend": "Je te compte désormais parmi les devisants. Tu raconteras la prochaine nouvelle.",
+   "confid": "Je vais te confier ma position : le parfait amour existe, mais il est rare, et il ne s'achève vraiment qu'en Dieu."
+  },
+  "labruyere": {
+   "ask": [
+    "Attends, j'avais une question… ah oui :",
+    "Je cherche mes gants depuis une heure. Pendant ce temps, dis-moi :",
+    "Le prince m'a demandé… ou était-ce toi ? Bref :"
+   ],
+   "good": [
+    "Exact ! Enfin, je crois. Oui, exact.",
+    "Bravo ! Je note ça… où ai-je mis ma plume ?",
+    "Tu as l'œil d'un moraliste !"
+   ],
+   "bad": [
+    "Hmm, non. Mais ne t'inquiète pas, j'ai déjà oublié la question.",
+    "Raté. Même moi, j'aurais su… peut-être.",
+    "Pas tout à fait. Comme moi avec mes chaussures."
+   ],
+   "jokes": [
+    "Ce matin, je suis allé à la messe en robe de chambre. Personne n'a rien remarqué. Enfin, si.",
+    "J'ai salué mon propre reflet. Il m'a rendu mon salut, c'est déjà ça.",
+    "On dit que Monsieur de La Bruyère s'est inspiré de moi. Je ne m'en souviens pas.",
+    "Giton occupe tout le banc. Phédon tient sur le bord. Moi, je ne sais plus où je me suis assis."
+   ],
+   "advice": [
+    "Moraliste n'est pas moralisateur : il observe les mœurs, il ne fait pas forcément la morale.",
+    "La Bruyère n'est pas un précurseur de la Révolution : sa critique est morale, pas politique.",
+    "Les noms grecs font des types universels. Le public cherchait des « clés », mais La Bruyère les refusait.",
+    "Sujet possible : « La forme fragmentaire est-elle une faiblesse ou une force ? » Pense à Barthes et à Escola."
+   ],
+   "gift": "Du thé ! Merci. Je vais le poser… quelque part. Je le retrouverai sûrement.",
+   "yes": "À la bonne heure ! Suis-moi… non, par là.",
+   "no": "Moi non plus, je ne sais jamais où j'en suis. Faisons la route ensemble.",
+   "friend": "Toi, je ne t'oublierai pas. C'est rare, crois-moi.",
+   "confid": "Un secret : je ne suis pas vraiment distrait. Je regarde la cour, et elle ne mérite pas qu'on y fasse attention."
+  },
+  "manon": {
+   "ask": [
+    "Avant que le chevalier ne reprenne son récit, dites-moi :",
+    "Une question me trotte dans la tête, ici, à Calais :",
+    "Vous qui écoutez avec moi, répondez :"
+   ],
+   "good": [
+    "Vous lisez entre les lignes, comme il le faut.",
+    "Fort juste. Des Grieux lui-même n'aurait pas mieux plaidé.",
+    "Voilà une réponse d'honnête homme."
+   ],
+   "bad": [
+    "Prenez garde : on se laisse vite emporter par ce récit.",
+    "Non. Le narrateur vous a peut-être égaré·e.",
+    "Pas tout à fait. Relisons ensemble."
+   ],
+   "jokes": [
+    "Le chevalier m'a raconté son histoire pendant des heures. J'ai dû commander trois soupers.",
+    "Des Grieux dit que c'est la fatalité. Tiberge dit que c'est sa faute. Moi, je paie l'auberge.",
+    "On m'appelle « l'homme de qualité ». C'est flatteur, mais un peu long sur une carte de visite.",
+    "J'ai donné de l'argent à des Grieux à Pacy. Je n'ai jamais revu mes louis d'or."
+   ],
+   "advice": [
+    "Ne prends pas l'« Avis de l'auteur » au pied de la lettre : le roman émeut en faveur des amants plus qu'il ne les condamne.",
+    "Méfie-toi du narrateur : tout ce que tu sais de Manon, tu le sais par celui qui l'aime et qui se défend.",
+    "Manon trahit par peur de la pauvreté, pas par absence d'amour : l'argent est le vrai moteur du roman.",
+    "Sujet possible : « Peut-on faire confiance au narrateur de Manon Lescaut ? » Pense à Rousset, Sermain et Démoris."
+   ],
+   "gift": "Un thé ! Voilà qui change du vin de l'auberge. Je vous remercie.",
+   "yes": "Alors asseyez-vous. Le chevalier va commencer.",
+   "no": "Peu importe. Écoutez le récit, mais gardez votre jugement.",
+   "friend": "Je vous considère désormais comme un·e confident·e de cette triste histoire.",
+   "confid": "Ce que je pense vraiment ? Manon reste une énigme. C'est peut-être cela, la grandeur du livre."
+  },
+  "rimbaud": {
+   "ask": [
+    "Hé, toi. Une question, entre deux fugues :",
+    "J'ai écrit une question au dos d'un poème :",
+    "Dis-moi, sous les étoiles :"
+   ],
+   "good": [
+    "Pas mal ! Tu as des semelles de vent, toi aussi.",
+    "Juste. Tu ferais un·e bon·ne voyant·e.",
+    "Exact. Izambard serait content."
+   ],
+   "bad": [
+    "Bof. Mais je préfère une erreur vivante à une réponse de Parnassien.",
+    "Faux, mais pas grave : il faut un long dérèglement de tous les sens.",
+    "Non. Même moi, j'ai raturé des vers."
+   ],
+   "jokes": [
+    "Mes poches sont crevées. C'est pour ça que j'écris mes poèmes dans ma tête.",
+    "J'ai envoyé mes vers à Banville. Il ne m'a pas répondu. Il doit encore chercher la rime.",
+    "Ma mère appelle ça « fuguer ». Moi, j'appelle ça « faire de la recherche ».",
+    "On m'a enfermé à Mazas. Même là, j'ai trouvé des rimes."
+   ],
+   "advice": [
+    "On dit aujourd'hui « Recueil Demeny » : ce n'est pas un recueil publié, c'est une copie remise à un ami.",
+    "« Je est un autre » : le poète assiste à l'éclosion de sa pensée. C'est dans la lettre à Demeny du 15 mai 1871.",
+    "Rimbaud garde le vers pour mieux le faire craquer : regarde les rejets, les contre-rejets et les césures (Cornulier).",
+    "Sujet possible : « Rimbaud détruit-il les formes poétiques ou les renouvelle-t-il ? »"
+   ],
+   "gift": "Du thé ? Bon. C'est moins poétique, mais c'est gentil.",
+   "yes": "Alors viens. La route est longue jusqu'à Douai.",
+   "no": "Moi non plus, je ne savais rien à seize ans. Marche avec moi.",
+   "friend": "T'es pas comme les autres, toi. Je te lirai mes nouveaux vers.",
+   "confid": "Un secret : je crois que la poésie doit changer la vie. Pas seulement les rimes."
+  },
+  "cesaire": {
+   "ask": [
+    "Hé hé ! Une devinette du fou du roi :",
+    "Le roi dort, alors réponds vite :",
+    "Si tu te trompes, je te nomme duc de la Marmelade !"
+   ],
+   "good": [
+    "Bravo ! Tu mérites un titre : comte de la Bonne Réponse !",
+    "Ha ! Tu es plus sage que toute la cour.",
+    "Juste ! Shango lui-même applaudit."
+   ],
+   "bad": [
+    "Perdu ! Te voilà baron de la Confiture.",
+    "Ho ho ! Même le roi se trompe, et il est roi.",
+    "Raté ! Mais le fou te pardonne."
+   ],
+   "jokes": [
+    "Le roi veut une citadelle qui défie le temps. Moi, je veux juste un hamac qui défie la sieste.",
+    "Duc de la Marmelade, comte de Limonade… à quand le marquis du Jus de goyave ?",
+    "Les coqs Christophe et Pétion se battent encore. Je parie sur celui qui a le plus beau chapeau.",
+    "Je dis la vérité en riant. C'est plus sûr : on ne coupe pas la tête d'un rire."
+   ],
+   "advice": [
+    "La pièce ne parle pas que d'Haïti : elle parle aussi de l'Afrique des indépendances, dans les années 1960.",
+    "Christophe est grand et coupable à la fois : sa grandeur et sa faute ont la même source.",
+    "Le mélange du tragique et du bouffon rappelle Shakespeare plus que la tragédie classique française.",
+    "Sujet possible : « Christophe : héros ou tyran ? » Pense à Fanon et aux « mésaventures de la conscience nationale »."
+   ],
+   "gift": "Du thé pour le fou ! Le roi n'y a pas pensé, lui. Merci !",
+   "yes": "Alors grimpe ! La citadelle est en haut, évidemment.",
+   "no": "Pas grave ! Moi non plus, je ne sais rien. C'est pour ça qu'on me laisse parler.",
+   "friend": "Toi, tu es mon ami·e. Et un fou n'a pas beaucoup d'ami·es.",
+   "confid": "Ce que je ne dis jamais au roi : un peuple libre, ça ne se bâtit pas à coups de fouet."
+  },
+  "gram": {
+   "ask": [
+    "Prends ta plume. Analyse :",
+    "Un petit exercice, si tu le veux bien :",
+    "Voyons si la règle est bien rangée dans ta tête :"
+   ],
+   "good": [
+    "Parfait. La grammaire est une logique, et tu l'as comprise.",
+    "Exactement. Je te donnerais un bon point, s'il m'en restait.",
+    "Très bien. Mon hibou approuve."
+   ],
+   "bad": [
+    "Non, mais l'erreur est la mère de la règle.",
+    "Reprenons calmement : la nature d'abord, la fonction ensuite.",
+    "Pas encore. On se trompe, puis on retient."
+   ],
+   "jokes": [
+    "Mon hibou s'appelle Complément d'Agent. Il arrive toujours par la fenêtre.",
+    "J'ai vu un participe passé s'accorder tout seul. Il avait un COD derrière lui.",
+    "Le « que » conjonction et le « que » pronom se disputent depuis des siècles. Je ne m'en mêle plus.",
+    "Un élève m'a dit « malgré que ». J'ai dû m'asseoir."
+   ],
+   "advice": [
+    "Pour trouver une fonction, regarde la construction : préposition ? verbe d'état ? virgule ?",
+    "Participe passé avec avoir : cherche le COD. S'il est placé avant, on accorde.",
+    "« Que » conjonction n'a pas de fonction dans la subordonnée ; « que » relatif en a une.",
+    "Relative explicative : entre virgules, supprimable. Déterminative : sans virgule, elle restreint l'antécédent."
+   ],
+   "gift": "Du thé ! Voilà qui aide à analyser une concessive.",
+   "yes": "Bien. Assieds-toi au premier rang.",
+   "no": "C'est pour cela que je suis là. Commençons par les natures.",
+   "friend": "Tu es devenu·e mon meilleur élément. Ne le répète pas aux autres.",
+   "confid": "Entre nous : j'ai toujours préféré la raison de Port-Royal à l'usage de Vaugelas. Mais chut."
+  }
+ },
+ "illus": [],
+ "epreuves": {
+  "fabliaux": [
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Sujet : « Les fabliaux sont des contes à rire en vers » (Bédier). Quelle est la meilleure problématique ?",
+    "o": [
+     "Le rire des fabliaux est-il une fin en soi, ou porte-t-il une satire et une morale ?",
+     "Qui sont les auteurs des fabliaux ?",
+     "Résumer les principaux fabliaux du corpus.",
+     "Les fabliaux sont-ils écrits en vers ?"
+    ],
+    "x": "Une problématique discute la thèse du sujet. Les autres choix sont une question d'érudition, un catalogue ou une question fermée."
+   },
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Même sujet : remets dans l'ordre un plan dialectique.",
+    "ord": [
+     "Des contes faits pour faire rire : ruses, quiproquos, obscénité",
+     "Mais un rire qui juge : satire des vilains, des prêtres, des femmes, moralités finales",
+     "Un art du récit qui dépasse la farce : brièveté, parodie des genres nobles"
+    ],
+    "x": "Thèse, nuance, dépassement : le plan attendu par le jury."
+   },
+   {
+    "ep": "Écrit 2 · Didactique",
+    "q": "Dans quelle entrée du programme de 6e peut-on faire lire des fabliaux ?",
+    "o": [
+     "Résister au plus fort : ruses, mensonges et masques",
+     "Le monstre, aux limites de l'humain",
+     "Récits de création ; création poétique",
+     "Récits d'aventures"
+    ],
+    "x": "L'entrée de 6e « Résister au plus fort » associe fables, fabliaux et farces : la ruse du faible contre le puissant."
+   },
+   {
+    "ep": "Écrit 2 · Sémantique historique",
+    "q": "Quelle est l'évolution du mot « vilain » ?",
+    "o": [
+     "Latin villanus (habitant d'un domaine rural) → paysan non noble → laid, méchant",
+     "Latin vilis (sans valeur) → mendiant → voleur",
+     "Francique wilan (étranger) → ennemi → méchant",
+     "Latin vigilans (qui veille) → gardien → paysan"
+    ],
+    "x": "Villa = domaine rural. Le vilain est le paysan ; le mépris social glisse vers le sens moral péjoratif."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "En ancien français, « li vilains » s'oppose à « le vilain ». Que marque le -s de « vilains » ?",
+    "o": [
+     "Le cas sujet singulier (déclinaison à deux cas)",
+     "Le pluriel",
+     "Le féminin",
+     "Une faute de copiste"
+    ],
+    "x": "Masculin : cas sujet singulier li murs, cas régime le mur. La déclinaison disparaît en moyen français."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "Quel procédé de clôture est typique du fabliau ?",
+    "o": [
+     "Une moralité finale, souvent proverbiale et ironique",
+     "Un envoi au prince, comme dans la ballade",
+     "Un épilogue en prose",
+     "Une invocation à la Vierge"
+    ],
+    "x": "La moralité peut être décalée par rapport au récit : le rire l'emporte sur la leçon, ou la détourne."
+   },
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Quel défaut le jury sanctionne-t-il dans une dissertation sur les fabliaux ?",
+    "o": [
+     "Le catalogue de résumés sans analyse",
+     "Une problématique personnelle",
+     "Des citations courtes et commentées",
+     "Une ouverture en conclusion"
+    ],
+    "x": "Fiche de méthode : le paraphrasage et le résumé non commenté sont sanctionnés."
+   }
+  ],
+  "heptameron": [
+   {
+    "ep": "Citation à compléter",
+    "q": "Prologue (texte de 1559). Complète : « chacun dira quelque histoire qu'il aura veuë ou bien ouy dire à quelque homme digne de … »",
+    "o": [
+     "foy",
+     "loy",
+     "Dieu",
+     "memoire"
+    ],
+    "x": "« Digne de foi » : la règle des histoires véridiques, qui distingue le projet du Décaméron."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "« quelque histoire qu'il aura veuë » : pourquoi le participe porte-t-il la marque du féminin ?",
+    "o": [
+     "Il s'accorde avec le COD antéposé « qu' », qui reprend « histoire »",
+     "Il s'accorde avec le sujet « il »",
+     "Le féminin est une graphie sans valeur",
+     "Il s'accorde avec « chacun »"
+    ],
+    "x": "Avoir + COD placé avant : le participe s'accorde, déjà au XVIe siècle."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "« chacun dira quelque histoire qu'il aura veuë » : quelle est la valeur du futur antérieur ?",
+    "o": [
+     "L'antériorité par rapport à un autre fait futur (dira)",
+     "Une supposition sur le passé",
+     "Un ordre atténué",
+     "Un fait certain dans le présent"
+    ],
+    "x": "Voir précède dire : futur antérieur de l'accompli dans le futur."
+   },
+   {
+    "ep": "Reconnaître un extrait",
+    "q": "« En la ville d'Amboise y auoit vn muletier qui seruoit la Royne de Nauarre… » D'où vient ce début ?",
+    "o": [
+     "Nouvelle 2, racontée par Oisille",
+     "Nouvelle 1, racontée par Simontault",
+     "Nouvelle 10, racontée par Parlamente",
+     "Nouvelle 4, racontée par Ennasuite"
+    ],
+    "x": "La muletière d'Amboise préfère mourir plutôt que céder. Oisille veut répondre au mal que Simontault a dit des femmes."
+   },
+   {
+    "ep": "Reconnaître un extrait",
+    "q": "« Amours d'Amadour & Florinde, ou sont contenues maintes ruses & dissimulations, auec la treslouable chasteté de Florinde. » Quelle nouvelle ?",
+    "o": [
+     "Nouvelle 10, racontée par Parlamente",
+     "Nouvelle 9, racontée par Dagoucin",
+     "Nouvelle 19, racontée par Parlamente",
+     "Nouvelle 2, racontée par Oisille"
+    ],
+    "x": "La plus longue nouvelle des deux journées : Amadour, la vertu de Florinde, la dissimulation."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "Nouvelle 9 : le gentilhomme mourant confie son esprit « à Dieu, qui est parfaicte amour & charité ». Quel est l'enjeu ?",
+    "o": [
+     "L'amour humain honnête se convertit en amour de Dieu (idéal du parfait amour)",
+     "Une satire du clergé",
+     "Une parodie de l'amour courtois",
+     "Un blasphème puni par la mort"
+    ],
+    "x": "Dagoucin illustre le « parfait amour » néoplatonicien et évangélique : aimer la créature mène au Créateur."
+   },
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Sujet : « L'Heptaméron est moins un recueil de nouvelles qu'un recueil de débats. » Meilleure problématique ?",
+    "o": [
+     "Les récits valent-ils par eux-mêmes, ou comme matière à interpréter que la conversation des devisants met en débat ?",
+     "Combien de nouvelles comptent les deux premières journées ?",
+     "Marguerite de Navarre est-elle féministe ?",
+     "Résumer les débats après chaque nouvelle."
+    ],
+    "x": "La problématique reprend la tension du sujet : récit et débat, vérité et interprétation."
+   },
+   {
+    "ep": "Écrit 2 · Sémantique historique",
+    "q": "Quelle est l'évolution de « honnête » ?",
+    "o": [
+     "Latin honestus (honorable) → XVIe : conforme à l'honneur, chaste → XVIIe : honnête homme → aujourd'hui : probe",
+     "Latin honor (charge) → fonctionnaire → poli",
+     "Francique hauni (honte) → honteux → modeste",
+     "Latin onus (charge) → pesant → sérieux"
+    ],
+    "x": "Dans l'Heptaméron, l'« honnête » amour est un amour chaste, compatible avec l'honneur."
+   }
+  ],
+  "labruyere": [
+   {
+    "ep": "Reconnaître un extrait",
+    "q": "« Un homme qui sait la cour est maître de son geste, de ses yeux et de son visage » : quel chapitre ?",
+    "o": [
+     "De la cour (VIII)",
+     "Des grands (IX)",
+     "De l'homme (XI)",
+     "De la ville (VII)"
+    ],
+    "x": "Remarque 2 : la dissimulation comme art du courtisan."
+   },
+   {
+    "ep": "Citation à compléter",
+    "q": "Complète : « La cour est comme un édifice bâti de marbre : je veux dire qu'elle est composée d'hommes fort durs, mais fort … »",
+    "o": [
+     "polis",
+     "froids",
+     "vains",
+     "faux"
+    ],
+    "x": "De la cour, remarque 10."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "« fort durs, mais fort polis » : quelle figure fait la pointe de la remarque ?",
+    "o": [
+     "Une syllepse : durs et polis valent pour le marbre et pour les courtisans",
+     "Une hyperbole",
+     "Une anaphore",
+     "Un oxymore"
+    ],
+    "x": "Sens propre (le marbre est dur et poli) et sens figuré (insensibles mais courtois) en même temps."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "« Un homme qui sait la cour est maître de son geste » : nature de la relative et fonction de « maître de son geste » ?",
+    "o": [
+     "Relative déterminative ; attribut du sujet",
+     "Relative explicative ; COD",
+     "Relative déterminative ; complément du nom",
+     "Complétive ; attribut du sujet"
+    ],
+    "x": "Sans la relative, on ne sait pas de quel homme il s'agit : elle restreint l'antécédent."
+   },
+   {
+    "ep": "Reconnaître un extrait",
+    "q": "« Giton a le teint frais, le visage plein et les joues pendantes… » : quel chapitre ?",
+    "o": [
+     "Des biens de fortune (VI)",
+     "De la société et de la conversation (V)",
+     "De la cour (VIII)",
+     "De l'homme (XI)"
+    ],
+    "x": "Remarque 83, le diptyque Giton / Phédon : « Il est riche. » / « Il est pauvre. »"
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "« Ménalque descend son escalier, ouvre sa porte pour sortir, il la referme » : quel procédé domine ?",
+    "o": [
+     "La juxtaposition de propositions brèves (parataxe), qui mécanise les gestes du distrait",
+     "La période oratoire",
+     "Le discours indirect libre",
+     "L'hypotaxe"
+    ],
+    "x": "De l'homme, remarque 7 : le distrait devient une mécanique, et le lecteur rit de la répétition."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "« L'on voit certains animaux farouches… » (De l'homme, 128) : comment est construite la remarque ?",
+    "o": [
+     "Une énigme qui se résout : « et en effet ils sont des hommes » (les paysans)",
+     "Un portrait en éloge",
+     "Une maxime suivie d'exemples",
+     "Un dialogue"
+    ],
+    "x": "La description animalise d'abord, puis la révélation renverse le regard et fait juger la société."
+   },
+   {
+    "ep": "Reconnaître un extrait",
+    "q": "« Arrias a tout lu, a tout vu, il veut le persuader ainsi » : quel chapitre ?",
+    "o": [
+     "De la société et de la conversation (V)",
+     "De la ville (VII)",
+     "Des grands (IX)",
+     "Du souverain ou de la république (X)"
+    ],
+    "x": "Remarque 9 : Arrias fait la leçon sur une cour du Nord… à celui qui en revient."
+   },
+   {
+    "ep": "Écrit 2 · Sémantique historique",
+    "q": "Quelle est l'évolution du verbe « étonner » ?",
+    "o": [
+     "Latin populaire *extonare (frapper du tonnerre) → XVIIe : ébranler, stupéfier → aujourd'hui : surprendre",
+     "Latin stare (se tenir) → s'arrêter → surprendre",
+     "Grec thauma (merveille) → admirer → surprendre",
+     "Latin tonsus (tondu) → humilier → surprendre"
+    ],
+    "x": "Le sens fort classique s'est affaibli : exemple type de sémantique historique."
+   }
+  ],
+  "manon": [
+   {
+    "ep": "Citation à compléter",
+    "q": "Complète : « Elle me parut si charmante que moi, qui n'avais jamais pensé à la différence des …, ni regardé une fille avec un peu d'attention… »",
+    "o": [
+     "sexes",
+     "rangs",
+     "âges",
+     "conditions"
+    ],
+    "x": "La rencontre d'Amiens : le coup de foudre de Des Grieux."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "« Elle me parut si charmante que moi… je me trouvai enflammé » : quelle subordonnée introduit « si… que » ?",
+    "o": [
+     "Une circonstancielle de conséquence",
+     "Une circonstancielle de concession",
+     "Une complétive",
+     "Une relative"
+    ],
+    "x": "Corrélation intensive si + adjectif… que : la conséquence (l'embrasement) découle de l'intensité (charmante)."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "« moi, qui n'avais jamais pensé… » : pourquoi le verbe est-il à la 1re personne ?",
+    "o": [
+     "Le relatif « qui » reprend « moi » et lui emprunte sa personne",
+     "Le verbe s'accorde avec « Elle »",
+     "C'est un archaïsme du XVIIIe",
+     "Le verbe est à l'impératif"
+    ],
+    "x": "Le relatif sujet transmet la personne de son antécédent. La relative est ici explicative."
+   },
+   {
+    "ep": "Reconnaître un extrait",
+    "q": "« J'avais marqué le temps de mon départ d'Amiens. Hélas ! que ne le marquais-je un jour plus tôt ! » Quel est ce moment ?",
+    "o": [
+     "La veille de la rencontre de Manon, au début du récit de Des Grieux",
+     "Le retour de Louisiane",
+     "La sortie de Saint-Lazare",
+     "La mort de Manon"
+    ],
+    "x": "La suite : « j'aurais porté chez mon père toute mon innocence »."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "« Hélas ! que ne le marquais-je un jour plus tôt ! » : que fait entendre cette exclamation ?",
+    "o": [
+     "La voix du narrateur âgé qui juge le jeune homme qu'il a été",
+     "Le discours de Manon",
+     "Un dialogue avec Tiberge",
+     "Le point de vue de l'Homme de qualité"
+    ],
+    "x": "Le double registre du roman-mémoires : je narrant et je narré."
+   },
+   {
+    "ep": "Citation à compléter",
+    "q": "Avis de l'auteur. Complète : « Il verra, dans la conduite de M. des Grieux, un exemple terrible de la force des … »",
+    "o": [
+     "passions",
+     "femmes",
+     "préjugés",
+     "lois"
+    ],
+    "x": "L'Avis donne au récit une portée morale ; la narration produit pourtant la sympathie."
+   },
+   {
+    "ep": "Citation à compléter",
+    "q": "Lettre de Manon. Complète : « car la fidélité que je souhaite de vous est celle du … »",
+    "o": [
+     "cœur",
+     "corps",
+     "sang",
+     "rang"
+    ],
+    "x": "Manon distingue fidélité du cœur et fidélité du corps : une morale qui déconcerte Des Grieux."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "« J'y plaçai l'idole de mon cœur » (l'ensevelissement de Manon) : quelle figure ?",
+    "o": [
+     "Une périphrase métaphorique qui dit l'amour idolâtre",
+     "Une litote",
+     "Une antithèse",
+     "Un zeugme"
+    ],
+    "x": "Le vocabulaire religieux détourné : Des Grieux a fait de Manon une divinité."
+   },
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Sujet : « Manon reste une énigme. » Quelle problématique ?",
+    "o": [
+     "L'opacité de Manon tient-elle à son caractère, ou au regard de Des Grieux, seul narrateur ?",
+     "Manon aime-t-elle l'argent ?",
+     "Résumer les trahisons de Manon.",
+     "Prévost est-il un abbé ?"
+    ],
+    "x": "Le point de vue unique du narrateur est la clé : nous ne voyons Manon que par lui."
+   }
+  ],
+  "rimbaud": [
+   {
+    "ep": "Citation à compléter",
+    "q": "Complète : « Je m'en allais, les poings dans mes poches … »",
+    "o": [
+     "crevées",
+     "trouées",
+     "vides",
+     "fermées"
+    ],
+    "x": "Ma Bohème (Fantaisie), Cahier de Douai, octobre 1870."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "« – Petit-Poucet rêveur, j'égrenais dans ma course / Des rimes. » Quel procédé ?",
+    "o": [
+     "Un rejet : « Des rimes » est rejeté au vers suivant",
+     "Un contre-rejet",
+     "Une diérèse",
+     "Une rime batelée"
+    ],
+    "x": "Le rejet met en valeur l'objet inattendu : le poète sème des rimes comme le Petit Poucet ses cailloux."
+   },
+   {
+    "ep": "Reconnaître un extrait",
+    "q": "« Il a deux trous rouges au côté droit. » D'où vient ce vers ?",
+    "o": [
+     "Le Dormeur du val : la chute révèle que le soldat est mort",
+     "Le Mal",
+     "Ma Bohème",
+     "Au Cabaret-Vert"
+    ],
+    "x": "Sonnet d'octobre 1870 : tout le poème prépare cette chute."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "« On n'est pas sérieux, quand on a dix-sept ans. » Valeur de « on » ?",
+    "o": [
+     "Indéfini à valeur généralisante, qui inclut le locuteur",
+     "Équivalent de « nous » familier seulement",
+     "Pronom personnel de 3e personne désignant un tiers précis",
+     "Pronom démonstratif"
+    ],
+    "x": "Roman, septembre 1870 : un vers-maxime, que la suite ironise."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "« A noir, E blanc, I rouge, U vert, O bleu : voyelles » : quelle notion éclaire ce vers ?",
+    "o": [
+     "La synesthésie (correspondance entre sons et couleurs)",
+     "La litote",
+     "L'allégorie de la mort",
+     "La prosopopée"
+    ],
+    "x": "Voyelles appartient aux Poésies de 1871, pas au Cahier de Douai."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "« Comme je descendais des Fleuves impassibles » : qui dit « je » ?",
+    "o": [
+     "Le bateau lui-même (prosopopée)",
+     "Rimbaud enfant",
+     "Un haleur",
+     "Le capitaine"
+    ],
+    "x": "Le Bateau ivre (1871) : l'énonciateur est le bateau, figure du poète libéré."
+   },
+   {
+    "ep": "Citation à compléter",
+    "q": "Lettre à Izambard (13 mai 1871). Complète : « Il s'agit d'arriver à l'inconnu par le dérèglement de tous les … »",
+    "o": [
+     "sens",
+     "vers",
+     "mots",
+     "rythmes"
+    ],
+    "x": "Dans la lettre à Demeny du 15 mai, il précise : « un long, immense et raisonné dérèglement »."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "« Je est un autre » : pourquoi « est » et non « suis » ?",
+    "o": [
+     "« Je » est employé comme un nom (autonymie) : sujet de 3e personne",
+     "Faute volontaire d'orthographe sans portée",
+     "Ancienne conjugaison",
+     "« Je » est un COD"
+    ],
+    "x": "La grammaire dit la thèse : le sujet est objet pour lui-même, « on me pense »."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "« Tandis que les crachats rouges de la mitraille / Sifflent tout le jour » : valeur de la subordonnée ?",
+    "o": [
+     "Temps (simultanéité), avec une nuance d'opposition",
+     "Cause",
+     "Condition",
+     "But"
+    ],
+    "x": "Le Mal : pendant le massacre, Dieu rit… Tandis que confronte deux réalités simultanées."
+   }
+  ],
+  "cesaire": [
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Sujet : « La Tragédie du roi Christophe est une tragédie de la décolonisation. » Meilleure problématique ?",
+    "o": [
+     "La chute de Christophe tient-elle à sa démesure personnelle ou à la situation d'un peuple qui doit inventer sa liberté ?",
+     "Qui était le vrai Henri Christophe ?",
+     "Césaire est-il martiniquais ?",
+     "Résumer les trois actes."
+    ],
+    "x": "Le tragique tient à la contradiction : grandeur et faute ont la même source."
+   },
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Même sujet : remets le plan dans l'ordre.",
+    "ord": [
+     "Un héros tragique : la démesure (hubris) de Christophe",
+     "Une tragédie politique : le mimétisme du modèle colonial, l'oppression du peuple",
+     "Un théâtre total qui dépasse la tragédie classique : bouffon, rituel, chants"
+    ],
+    "x": "Du personnage à l'histoire, puis à la forme : thèse, élargissement, dépassement."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "Le prologue montre un combat de coqs nommés Christophe et Pétion, commenté par un présentateur. Effet ?",
+    "o": [
+     "Une distanciation à la manière de Brecht : la politique donnée en spectacle",
+     "Une scène de pure couleur locale",
+     "Un rêve de Christophe",
+     "Un flash-back"
+    ],
+    "x": "Le spectateur est invité à juger plutôt qu'à s'identifier."
+   },
+   {
+    "ep": "Écrit 2 · Didactique",
+    "q": "Dans quelle entrée de 3e un extrait de la pièce trouve-t-il sa place ?",
+    "o": [
+     "Agir dans la cité : individu et pouvoir",
+     "Se raconter, se représenter",
+     "Le monstre, aux limites de l'humain",
+     "Avec autrui : familles, amis, réseaux"
+    ],
+    "x": "Le pouvoir, la liberté, la responsabilité du chef : entrée de 3e du cycle 4."
+   },
+   {
+    "ep": "Écrit 2 · Sémantique historique",
+    "q": "D'où vient le mot « tragédie » ?",
+    "o": [
+     "Grec tragôidia, « chant du bouc », lié au culte de Dionysos",
+     "Latin tragula, « javelot »",
+     "Grec trauma, « blessure »",
+     "Latin trahere, « traîner »"
+    ],
+    "x": "Césaire réinvente la tragédie avec des éléments rituels (tambours, vaudou, Shango)."
+   },
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Quel ouvrage de Fanon éclaire la cour copiée sur l'Europe (titres, étiquette) ?",
+    "o": [
+     "Peau noire, masques blancs (1952)",
+     "Discours sur le colonialisme (1950)",
+     "Cahier d'un retour au pays natal (1939)",
+     "Une saison au Congo (1966)"
+    ],
+    "x": "Fanon analyse le désir du colonisé de porter le masque du maître ; Les Damnés de la terre décrit les « mésaventures de la conscience nationale »."
+   },
+   {
+    "ep": "Écrit 2 · Stylistique",
+    "q": "Quel rôle joue Hugonin ?",
+    "o": [
+     "Un bouffon qui dit la vérité en riant et accompagne la chute du roi",
+     "Le confident tragique de Pétion",
+     "Le chœur antique",
+     "L'ambassadeur de France"
+    ],
+    "x": "Le mélange du tragique et du bouffon rappelle Shakespeare plus que la tragédie française."
+   }
+  ],
+  "transversal": [
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Remets dans l'ordre les étapes de l'introduction.",
+    "ord": [
+     "Accroche : situer l'œuvre, l'auteur, le contexte",
+     "Présentation du sujet et définition des termes",
+     "Problématique",
+     "Annonce du plan"
+    ],
+    "x": "Fiche de méthode, Écrit 1."
+   },
+   {
+    "ep": "Écrit 1 · Dissertation",
+    "q": "Quel plan le jury déconseille-t-il ?",
+    "o": [
+     "Le plan linéaire qui suit l'œuvre",
+     "Le plan dialectique",
+     "Le plan thématique en trois parties",
+     "Un plan avec transitions"
+    ],
+    "x": "Le plan linéaire tourne au résumé."
+   },
+   {
+    "ep": "Écrit 2 · Didactique",
+    "q": "Remets dans l'ordre les éléments d'une séquence.",
+    "ord": [
+     "Niveau de classe et objectifs",
+     "Problématique de la séquence",
+     "Séances (support, activités, objectifs)",
+     "Évaluation (formative ou sommative, critères)"
+    ],
+    "x": "Écrit 2, partie C : le traitement didactique."
+   },
+   {
+    "ep": "Écrit 2 · Sémantique historique",
+    "q": "Que demande la question de sémantique historique ?",
+    "o": [
+     "Retracer l'étymologie et l'évolution du sens d'un mot, du latin au français moderne",
+     "Analyser la versification d'un poème",
+     "Conjuguer un verbe ancien",
+     "Traduire un texte latin"
+    ],
+    "x": "Spécifique au CAPES bac +5 : latin, ancien français, moyen français, français classique, français moderne."
+   },
+   {
+    "ep": "Écrit 2 · Grammaire",
+    "q": "Quelle note est éliminatoire à un écrit ?",
+    "o": [
+     "5 sur 20 ou moins",
+     "8 sur 20 ou moins",
+     "0 seulement",
+     "10 sur 20 ou moins"
+    ],
+    "x": "À l'oral, seule la note 0 est éliminatoire."
+   }
+  ]
+ }
+}
